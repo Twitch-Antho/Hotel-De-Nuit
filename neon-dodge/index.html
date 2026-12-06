@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><meta name="theme-color" content="#090d1f"><title>Neon Dodge — Arcade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+<header class="topbar"><a class="brand" href="#play"><span class="brand-mark">✦</span>NEON DODGE</a><nav><a class="nav-link active" href="#play">JOUER</a><a class="nav-link" href="lore.html">LORE</a><a class="nav-link" href="#shop">BOUTIQUE</a></nav></header>
+<section class="hero" id="play"><div class="intro"><p class="eyebrow">ARCADE // SURVIE</p><h1>Évite.<br><span>Survis.</span></h1><p class="tagline">Traverse la pluie de météores, monte de niveaux et améliore ton score. Jusqu'où peux-tu aller ?</p><div class="controls-hint"><span><span class="key">←</span><span class="key">→</span> ou <strong>A</strong><strong>D</strong></span><span>pour te déplacer</span></div><div class="difficulty-panel"><div class="panel-heading"><small>⚙ DIFFICULTÉ</small><span id="rewardText">×1 PTS</span></div><div class="difficulty-options"><button class="difficulty active" data-difficulty="easy"><b>FACILE</b><small>×0.7</small></button><button class="difficulty" data-difficulty="normal"><b>NORMAL</b><small>×1.0</small></button><button class="difficulty" data-difficulty="hard"><b>DIFFICILE</b><small>×1.8</small></button></div></div></div>
+<div class="game-card"><div class="hud"><div><small>SCORE</small><b id="score">0</b></div><div><small>NIVEAU</small><b id="level" class="white">1</b></div><div class="status"><span id="statusDot" class="active"></span><span id="statusText">PRÊT</span></div></div><div class="canvas-wrap"><canvas id="game"></canvas><div id="overlay" hidden style="display: none;"><span class="overlay-icon">🎮</span><h2 id="overlayTitle">PRÊT À JOUER ?</h2><p id="overlayText">Évite les météores rouges.<br>Chaque niveau rapporte des points.</p><button id="startBtn">LANCER LA PARTIE <span>→</span></button></div></div><div class="game-footer"><span><span class="dot player-dot"></span>TOI</span><span><span class="dot danger-dot"></span>DANGER</span><span class="mobile-tip">👆 Touche l'écran pour jouer</span></div></div></section>
+<section class="shop" id="shop"><div class="section-title"><p class="eyebrow">GARAGE // BIENTÔT</p><h2>La boutique arrive.</h2><p>Prépare tes points : les premiers équipements sont en préparation. Débloquez de nouveaux navires et amélorations très bientôt !</p></div></section>
+<section class="ranking" id="ranking"><div><p class="eyebrow">PILOTES // LOCAL</p><h2>Ton classement</h2></div><div class="rank-card"><span class="rank-number">#1</span><span>TOI, PILOTE NÉON</span><strong id="bestScore">0</strong><small>MEILLEUR</small></div></section>
+<footer><span>NEON DODGE <b>v1.0</b></span><span>Un mini-jeu fait avec HTML, CSS & JavaScript</span></footer>
+</main><script src="game.js"></script>
+</body></html>

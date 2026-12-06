@@ -1,17 +1,157 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><meta name="theme-color" content="#090d1f"><title>Neon Dodge — Arcade</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hôtel de Nuit — jeu d'horreur coopératif</title>
+<meta name="description" content="Hôtel de Nuit : un jeu d'horreur coopératif de 1 à 4 joueurs. Fouillez un vieil hôtel la nuit, remplissez le chariot et revenez vivants.">
+<meta name="theme-color" content="#0b0706">
+<meta property="og:title" content="Hôtel de Nuit">
+<meta property="og:description" content="Jeu d'horreur coopératif, 1 à 4 joueurs. Fouillez. Ne faites pas de bruit. Revenez vivants.">
+<meta property="og:image" content="https://twitch-antho.github.io/Hotel-De-Nuit/assets/img/facade.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗝️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<main class="shell">
-<header class="topbar"><a class="brand" href="#play"><span class="brand-mark">✦</span>NEON DODGE</a><nav><a class="nav-link active" href="#play">JOUER</a><a class="nav-link" href="lore.html">LORE</a><a class="nav-link" href="#shop">BOUTIQUE</a></nav></header>
-<section class="hero" id="play"><div class="intro"><p class="eyebrow">ARCADE // SURVIE</p><h1>Évite.<br><span>Survis.</span></h1><p class="tagline">Traverse la pluie de météores, monte de niveaux et améliore ton score. Jusqu'où peux-tu aller ?</p><div class="controls-hint"><span><span class="key">←</span><span class="key">→</span> ou <strong>A</strong><strong>D</strong></span><span>pour te déplacer</span></div><div class="difficulty-panel"><div class="panel-heading"><small>⚙ DIFFICULTÉ</small><span id="rewardText">×1 PTS</span></div><div class="difficulty-options"><button class="difficulty active" data-difficulty="easy"><b>FACILE</b><small>×0.7</small></button><button class="difficulty" data-difficulty="normal"><b>NORMAL</b><small>×1.0</small></button><button class="difficulty" data-difficulty="hard"><b>DIFFICILE</b><small>×1.8</small></button></div></div></div>
-<div class="game-card"><div class="hud"><div><small>SCORE</small><b id="score">0</b></div><div><small>NIVEAU</small><b id="level" class="white">1</b></div><div class="status"><span id="statusDot" class="active"></span><span id="statusText">PRÊT</span></div></div><div class="canvas-wrap"><canvas id="game"></canvas><div id="overlay" hidden style="display: none;"><span class="overlay-icon">🎮</span><h2 id="overlayTitle">PRÊT À JOUER ?</h2><p id="overlayText">Évite les météores rouges.<br>Chaque niveau rapporte des points.</p><button id="startBtn">LANCER LA PARTIE <span>→</span></button></div></div><div class="game-footer"><span><span class="dot player-dot"></span>TOI</span><span><span class="dot danger-dot"></span>DANGER</span><span class="mobile-tip">👆 Touche l'écran pour jouer</span></div></div></section>
-<section class="shop" id="shop"><div class="section-title"><p class="eyebrow">GARAGE // BIENTÔT</p><h2>La boutique arrive.</h2><p>Prépare tes points : les premiers équipements sont en préparation. Débloquez de nouveaux navires et amélorations très bientôt !</p></div></section>
-<section class="ranking" id="ranking"><div><p class="eyebrow">PILOTES // LOCAL</p><h2>Ton classement</h2></div><div class="rank-card"><span class="rank-number">#1</span><span>TOI, PILOTE NÉON</span><strong id="bestScore">0</strong><small>MEILLEUR</small></div></section>
-<footer><span>NEON DODGE <b>v1.0</b></span><span>Un mini-jeu fait avec HTML, CSS & JavaScript</span></footer>
-</main><script src="game.js"></script>
-</body></html>
+
+<header class="topbar">
+  <a class="brand" href="#haut">HÔTEL DE NUIT</a>
+  <nav>
+    <a href="#trailer">Trailer</a>
+    <a href="#principe">Le principe</a>
+    <a href="#etages">Les étages</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#code">Code</a>
+  </nav>
+</header>
+
+<section class="hero" id="haut">
+  <div class="hero-bg" style="background-image:url('assets/img/facade.jpg')"></div>
+  <div class="hero-torch" aria-hidden="true"></div>
+  <div class="hero-content">
+    <p class="eyebrow">Jeu d'horreur coopératif · 1 à 4 joueurs</p>
+    <h1>HÔTEL<br>DE NUIT</h1>
+    <p class="tagline">Fouillez. Ne faites pas de bruit.<br><strong>Revenez vivants.</strong></p>
+    <div class="cta">
+      <a class="btn primary" href="#trailer">▶ Voir le trailer</a>
+      <a class="btn" href="https://github.com/Twitch-Antho/Hotel-De-Nuit">Le repo GitHub</a>
+    </div>
+    <p class="status"><span class="dot"></span> En développement</p>
+  </div>
+  <p class="hint">Bougez la souris : c'est votre lampe.</p>
+</section>
+
+<section id="trailer" class="section">
+  <h2>Le trailer</h2>
+  <div class="video">
+    <video controls preload="metadata" poster="assets/img/titre.jpg">
+      <source src="assets/trailer.mp4" type="video/mp4">
+      Votre navigateur ne lit pas cette vidéo.
+    </video>
+  </div>
+</section>
+
+<section id="principe" class="section">
+  <h2>Le principe</h2>
+  <p class="lead">Vous êtes des <em>récupérateurs</em>. Un client mystérieux vous envoie de nuit dans un hôtel abandonné depuis des années. Il paie pour tout ce que vous ramenez. Mais l'hôtel n'est pas vide.</p>
+  <ol class="steps">
+    <li><span>1</span><h3>Entrez</h3><p>Jusqu'à 4 amis, dans la salle d'attente. Quelqu'un tient la lampe ?</p></li>
+    <li><span>2</span><h3>Fouillez</h3><p>Chambres, coffres, valises. Le butin, et les bouts de carte pour descendre.</p></li>
+    <li><span>3</span><h3>Ramenez</h3><p>Le chariot, jusqu'au départ. Les objets fragiles n'aiment pas tomber.</p></li>
+    <li><span>4</span><h3>Dépensez</h3><p>À la boutique : lampe, talkie-walkie, armes. Puis on y retourne.</p></li>
+  </ol>
+</section>
+
+<section class="section features">
+  <article class="feature">
+    <img src="assets/img/lampe.jpg" alt="Un récupérateur avance avec sa lampe torche" loading="lazy">
+    <div><h3>La lampe, votre meilleure amie</h3><p>Sa batterie se vide. Quand elle faiblit, la lumière grésille. Et une lampe allumée se voit de loin…</p></div>
+  </article>
+  <article class="feature reverse">
+    <img src="assets/img/equipe.jpg" alt="L'équipe de récupérateurs devant l'hôtel" loading="lazy">
+    <div><h3>Une voix qui porte… pas trop loin</h3><p>Le chat vocal est de proximité : vos amis ne vous entendent que de près, étouffés par les murs. Vous n'êtes pas les seuls à écouter.</p></div>
+  </article>
+  <article class="feature">
+    <img src="assets/img/armoire.jpg" alt="Une armoire où se cacher" loading="lazy">
+    <div><h3>Cachez-vous</h3><p>Armoires, placards, dessous de lits. Caché, on ne vous voit plus. Mais retenez votre souffle : on peut encore vous entendre.</p></div>
+  </article>
+  <article class="feature reverse">
+    <img src="assets/img/boutique.jpg" alt="La boutique de l'hôtel" loading="lazy">
+    <div><h3>La boutique</h3><p>Le butin est revendu, l'argent est commun. Équipez l'équipe pour la nuit suivante, et accomplissez les missions du client pour gagner plus.</p></div>
+  </article>
+</section>
+
+<section id="etages" class="section">
+  <h2>Les étages</h2>
+  <p class="lead">Chaque étage a son ambiance, ses habitants et ses règles. On les apprend en jouant. Et en mourant.</p>
+  <div class="floors">
+    <article style="background-image:url('assets/img/couloir.jpg')"><b>1</b><h3>L'hôtel abandonné</h3><p>Réception, couloirs, chambres. On apprend les règles.</p></article>
+    <article style="background-image:url('assets/img/restaurant.jpg')"><b>2</b><h3>Les cuisines</h3><p>Ça sent encore la cuisine. Quelqu'un est aux fourneaux ?</p></article>
+    <article style="background-image:url('assets/img/carrelage.jpg')"><b>3</b><h3>L'étage hanté</h3><p>Plongé dans le noir. Prenez des piles.</p></article>
+    <article style="background-image:url('assets/img/etage4.jpg')"><b>4</b><h3>L'étage habité</h3><p>Vous n'êtes pas seuls à dormir ici. Discrétion obligatoire.</p></article>
+    <article class="mystery"><b>?</b><h3>Et plus bas…</h3><p>Personne n'en est revenu pour en parler.</p></article>
+  </div>
+</section>
+
+<section class="section habitants">
+  <h2>Ils vous attendent</h2>
+  <p class="lead">On ne vous dira rien sur eux. Vous les reconnaîtrez.</p>
+  <div class="teasers">
+    <figure><img src="assets/img/cuisine.jpg" alt="Une silhouette dans les cuisines" loading="lazy"><figcaption>« Le service n'est pas terminé. »</figcaption></figure>
+    <figure><img src="assets/img/piano.jpg" alt="Une silhouette au piano" loading="lazy"><figcaption>« Chut. Elle joue. »</figcaption></figure>
+  </div>
+</section>
+
+<section id="galerie" class="section">
+  <h2>Galerie</h2>
+  <div class="gallery">
+    <a href="assets/img/facade.jpg"><img src="assets/img/facade.jpg" alt="La façade de l'hôtel" loading="lazy"></a>
+    <a href="assets/img/couloir.jpg"><img src="assets/img/couloir.jpg" alt="Un couloir" loading="lazy"></a>
+    <a href="assets/img/restaurant.jpg"><img src="assets/img/restaurant.jpg" alt="Le restaurant" loading="lazy"></a>
+    <a href="assets/img/etage4.jpg"><img src="assets/img/etage4.jpg" alt="Le 4e étage" loading="lazy"></a>
+    <a href="assets/img/chariot.jpg"><img src="assets/img/chariot.jpg" alt="Le chariot" loading="lazy"></a>
+    <a href="assets/img/carrelage.jpg"><img src="assets/img/carrelage.jpg" alt="Une salle carrelée" loading="lazy"></a>
+    <a href="assets/img/perso.jpg"><img src="assets/img/perso.jpg" alt="Un récupérateur" loading="lazy"></a>
+    <a href="assets/img/boutique.jpg"><img src="assets/img/boutique.jpg" alt="La boutique" loading="lazy"></a>
+  </div>
+</section>
+
+<section id="code" class="section code">
+  <h2>Le design et le code, en libre</h2>
+  <p class="lead">Le document de design du jeu (sans spoiler) et quelques scripts C# du jeu sont publiés sur GitHub. Le code est sous licence MIT : servez-vous pour vos propres jeux.</p>
+  <div class="cards">
+    <a class="card" href="https://github.com/Twitch-Antho/Hotel-De-Nuit/blob/main/DESIGN.md"><h3>📜 Le design du jeu</h3><p>La boucle de jeu, le bruit, la lumière, les cachettes, la boutique…</p></a>
+    <a class="card" href="https://github.com/Twitch-Antho/Hotel-De-Nuit/tree/main/code-source"><h3>🔦 La lampe torche</h3><p>Batterie, grésillement, balancement au rythme des pas.</p></a>
+    <a class="card" href="https://github.com/Twitch-Antho/Hotel-De-Nuit/tree/main/code-source"><h3>🔊 L'indicateur de bruit</h3><p>Un HUD entièrement dessiné en code, sans aucune image.</p></a>
+    <a class="card" href="https://github.com/Twitch-Antho/Hotel-De-Nuit/tree/main/code-source"><h3>🚪 Interactions et cachettes</h3><p>Visée tolérante, « [E] Se cacher », touches réassignables.</p></a>
+  </div>
+</section>
+
+<footer>
+  <p><strong>HÔTEL DE NUIT</strong> · Unity 6 · en développement</p>
+  <p><a href="https://github.com/Twitch-Antho/Hotel-De-Nuit">GitHub</a> · <a href="neon-dodge/">Bonus : le mini-jeu Neon Dodge</a></p>
+  <p class="small">© 2026 Antho. Images et vidéo tous droits réservés. Code du dossier code-source sous licence MIT.</p>
+</footer>
+
+<div class="lightbox" hidden><img alt=""></div>
+
+<script>
+  // La lampe : le halo suit la souris dans l'en-tête.
+  const hero = document.querySelector('.hero');
+  hero.addEventListener('pointermove', e => {
+    const r = hero.getBoundingClientRect();
+    hero.style.setProperty('--x', ((e.clientX - r.left) / r.width * 100) + '%');
+    hero.style.setProperty('--y', ((e.clientY - r.top) / r.height * 100) + '%');
+  });
+  // Galerie : clic = grande image.
+  const box = document.querySelector('.lightbox'), boxImg = box.querySelector('img');
+  document.querySelectorAll('.gallery a').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); boxImg.src = a.href; boxImg.alt = a.querySelector('img').alt; box.hidden = false;
+  }));
+  box.addEventListener('click', () => box.hidden = true);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') box.hidden = true; });
+</script>
+</body>
+</html>
