@@ -50,7 +50,6 @@ Les créatures de l'hôtel, elles, sont à découvrir en jeu. 👀
 | [`DESIGN.md`](DESIGN.md) | Le document de design : l'idée, la boucle de jeu, les mécaniques (sans spoiler) |
 | [`code-source/`](code-source/) | Quelques scripts C# du jeu (Unity), offerts librement sous licence MIT |
 | [`index.html`](index.html) + [`assets/`](assets/) | Le site du jeu (GitHub Pages) |
-| [`neon-dodge/`](neon-dodge/) | Un ancien mini-jeu d'arcade, jouable dans le navigateur |
 
 Le jeu complet (niveaux, créatures, histoire) n'est **pas** publié ici, pour garder la surprise.
 

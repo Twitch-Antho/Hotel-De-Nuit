@@ -77,7 +77,7 @@ Chaque nuit, le client confie **3 missions bonus** tirées au hasard : ramener u
 | **4** | Un étage où l'on n'est pas seuls à dormir. Ici, la discrétion n'est pas une option. |
 | **?** | Et plus bas… |
 
-<img src="assets/img/restaurant.jpg" alt="Le restaurant" width="49%"> <img src="assets/img/etage4.jpg" alt="Un étage habité" width="49%">
+<img src="assets/img/cuisines.jpg" alt="Les cuisines (étage 2)" width="49%"> <img src="assets/img/hante.jpg" alt="L'étage hanté (étage 3)" width="49%">
 
 ## 6. Les commandes
 
