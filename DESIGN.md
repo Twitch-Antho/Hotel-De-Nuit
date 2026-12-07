@@ -8,6 +8,8 @@
 
 Une équipe de 1 à 4 amis fouille un hôtel hanté la nuit pour revendre ce qu'elle trouve, en coopérant à la voix, sans se faire repérer.
 
+Vous êtes des récupérateurs déguisés en déménageurs.
+
 ## 2. Les piliers
 
 | Pilier | Ce que ça veut dire en jeu |

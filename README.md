@@ -17,7 +17,7 @@ Fouillez un vieil hôtel la nuit, remplissez le chariot… et revenez vivants.
 
 ## Le jeu
 
-Vous êtes des **récupérateurs**. Un mystérieux client vous envoie, de nuit, dans un hôtel abandonné depuis des années. Il paie pour tout ce que vous ramenez : chandeliers, montres, tableaux, matériaux… et parfois des objets bien plus étranges.
+Vous êtes des récupérateurs déguisés en déménageurs. Un mystérieux client vous envoie, de nuit, dans un hôtel abandonné depuis des années. Il paie pour tout ce que vous ramenez : chandeliers, montres, tableaux, matériaux… et parfois des objets bien plus étranges.
 
 Mais l'hôtel n'est pas vide. Il faut **fouiller sans bruit**, garder sa **lampe** chargée, se **cacher** quand quelque chose approche, et ramener le **chariot** au point de départ. Plus vous descendez dans les étages, plus les nuits sont longues.
 
@@ -55,14 +55,16 @@ Le jeu complet (niveaux, créatures, histoire) n'est **pas** publié ici, pour g
 
 ## Statut
 
-Le jeu approche de son **lancement** ! Le [trailer de lancement](assets/trailer.mp4) (15 s) montre les bases : l'arrivée en camion, la fouille dans le noir, et quelques habitants de l'hôtel.
+En développement, sortie prévue en 2028 sur Steam.
+
+Le [trailer](assets/trailer.mp4) montre les bases : l'arrivée en camion, la fouille dans le noir, et quelques habitants de l'hôtel.
 
 Nouveautés récentes :
 - une courte cinématique quand le camion arrive devant l'hôtel, puis quand l'équipe en descend ;
 - de nouvelles créatures au 3e étage ;
-- une option **Pixelisation** (style rétro) dans les réglages Image.
-
-Suivez le site pour la date de sortie !
+- une option **Pixelisation** (style rétro) dans les réglages Image ;
+- un nouvel étage en préparation, avec un but différent des autres ;
+- le carnet de l'équipe de nuit, à la boutique, garde une page pour chaque étage.
 
 ---
 
