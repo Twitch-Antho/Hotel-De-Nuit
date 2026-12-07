@@ -139,6 +139,8 @@ namespace HotelDeNuit.Player
         void OnGUI()
         {
             if (!showDebugHud || !isLocalPlayer || !hasFlashlight) return;
+            var gm = HotelDeNuit.Game.GameManager.Instance;
+            if (gm != null && gm.Phase.Value == HotelDeNuit.Game.GamePhase.Attente) return; // lobby : pas de HUD
             GUI.matrix = Matrix4x4.identity;
             const float w = 160f, h = 14f;
             var back = new Rect(20f, Screen.height - 40f, w, h);

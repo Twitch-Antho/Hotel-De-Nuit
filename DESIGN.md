@@ -21,7 +21,7 @@ Une équipe de 1 à 4 amis fouille un hôtel hanté la nuit pour revendre ce qu'
 
 ```mermaid
 flowchart LR
-    A[Salle d'attente<br/>1 à 4 joueurs] --> B[Fouille de l'étage]
+    A[Le camion de déménagement<br/>1 à 4 joueurs] --> B[Fouille de l'étage]
     B --> C[Retour au départ<br/>avec le chariot]
     C --> D[Boutique<br/>vente + achats]
     D -->|carte incomplète| B
@@ -29,7 +29,7 @@ flowchart LR
     E --> B
 ```
 
-1. **La salle d'attente** : l'hôte attend ses amis et lance la partie.
+1. **Le camion de déménagement** : assis à l'arrière, l'hôte attend ses amis et lance la partie ; le camion freine devant l'hôtel.
 2. **La fouille** : on explore l'étage, on ouvre les coffres, on ramasse le butin et on cherche les **bouts de carte**.
 3. **Le retour** : toute l'équipe revient au point de départ avec le chariot et tire le levier.
 4. **La boutique** : le butin est vendu, l'argent est commun. On achète de l'équipement.
