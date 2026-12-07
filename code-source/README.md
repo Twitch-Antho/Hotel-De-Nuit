@@ -10,6 +10,7 @@ Ce sont des **extraits** : ils viennent d'un projet plus grand et certains font 
 | [`Player/NoiseMeter.cs`](Player/NoiseMeter.cs) | L'indicateur de bruit du HUD : panneau arrondi, icône de haut-parleur et barres du vert au rouge, le tout dessiné en code (aucune image). | Non |
 | [`Player/KeyBindings.cs`](Player/KeyBindings.cs) | Touches réassignables, sauvegardées sur le PC. Les touches sont « physiques » : Avancer = Z en AZERTY, W en QWERTY. | Non (Input System) |
 | [`Player/PlayerInteractor.cs`](Player/PlayerInteractor.cs) | Le « [E] Ouvrir la porte » : visée tolérante (rayon puis cône étroit), en vérifiant qu'aucun mur ne bloque. | Oui (`PlayerNetwork`, `Cart`) |
+| [`Player/Pixelation.cs`](Player/Pixelation.cs) | Rendu « gros pixels » rétro en 4 niveaux : baisse l'échelle de rendu d'URP et agrandit sans lissage. Sauvegardé sur le PC. | Non (URP) |
 | [`World/IInteractable.cs`](World/IInteractable.cs) | L'interface commune de tout ce qu'on utilise avec E. | `PlayerNetwork` |
 | [`World/HidingSpot.cs`](World/HidingSpot.cs) | Cachettes (armoires, dessous de lit) : une personne à la fois, porte qui s'ouvre puis se referme. | Oui (`PlayerNetwork`, `LevelLayout`) |
 | [`World/FlickeringLight.cs`](World/FlickeringLight.cs) | Lampe qui grésille et se coupe au hasard, avec l'ampoule qui s'éteint en même temps. | `LampGlow` (pour l'ampoule) |

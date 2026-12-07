@@ -55,7 +55,14 @@ Le jeu complet (niveaux, créatures, histoire) n'est **pas** publié ici, pour g
 
 ## Statut
 
-Le jeu est **en développement**. Une sortie est prévue plus tard. Suivez le site pour les nouvelles !
+Le jeu approche de son **lancement** ! Le [trailer de lancement](assets/trailer.mp4) (15 s) montre les bases : l'arrivée en camion, la fouille dans le noir, et quelques habitants de l'hôtel.
+
+Nouveautés récentes :
+- une courte cinématique quand le camion arrive devant l'hôtel, puis quand l'équipe en descend ;
+- de nouvelles créatures au 3e étage ;
+- une option **Pixelisation** (style rétro) dans les réglages Image.
+
+Suivez le site pour la date de sortie !
 
 ---
 
