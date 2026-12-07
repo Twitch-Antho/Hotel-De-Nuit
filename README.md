@@ -34,6 +34,10 @@ Mais l'hôtel n'est pas vide. Il faut **fouiller sans bruit**, garder sa **lampe
 
 ## Ce qu'on y fait
 
+<img src="assets/img/lobby.jpg" alt="Le lobby à l'arrière du camion : 4 sièges et 5 couleurs de combinaison" width="100%">
+
+**Jouez à 4, chacun sa couleur** : avant chaque nuit, l'équipe attend à l'arrière du camion. Chacun choisit la couleur de sa combinaison et règle son micro.
+
 - **Fouiller** les chambres, les coffres et les valises pour trouver du butin.
 - **Porter** les objets jusqu'au chariot. Attention, les objets fragiles perdent de la valeur s'ils tombent.
 - **Se parler** avec le chat vocal de proximité : vos amis ne vous entendent que de près… et vous n'êtes pas les seuls à écouter.
@@ -50,6 +54,7 @@ Les créatures de l'hôtel, elles, sont à découvrir en jeu. 👀
 | [`DESIGN.md`](DESIGN.md) | Le document de design : l'idée, la boucle de jeu, les mécaniques (sans spoiler) |
 | [`code-source/`](code-source/) | Quelques scripts C# du jeu (Unity), offerts librement sous licence MIT |
 | [`index.html`](index.html) + [`assets/`](assets/) | Le site du jeu (GitHub Pages) |
+| [`assets/press/`](assets/press/) | Le press kit : logo, 5 captures en 1080p, descriptions courte et longue |
 
 Le jeu complet (niveaux, créatures, histoire) n'est **pas** publié ici, pour garder la surprise.
 
@@ -57,7 +62,8 @@ Le jeu complet (niveaux, créatures, histoire) n'est **pas** publié ici, pour g
 
 En développement, sortie prévue en 2028 sur Steam.
 
-Le [trailer](assets/trailer.mp4) montre les bases : l'arrivée en camion, la fouille dans le noir, et quelques habitants de l'hôtel.
+Le [teaser](assets/trailer.mp4) (15 s) montre les bases : l'arrivée en camion, la fouille dans le noir, et quelques habitants de l'hôtel.<br>
+**Trailer complet (1 min) : bientôt.**
 
 Nouveautés récentes :
 - une courte cinématique quand le camion arrive devant l'hôtel, puis quand l'équipe en descend ;
@@ -65,6 +71,19 @@ Nouveautés récentes :
 - une option **Pixelisation** (style rétro) dans les réglages Image ;
 - un nouvel étage en préparation, avec un but différent des autres ;
 - le carnet de l'équipe de nuit, à la boutique, garde une page pour chaque étage.
+
+## Journal de développement
+
+- **07/12/2026** : nouvel étage prêt pour la V1, avec un but différent ; le carnet de l'équipe de nuit passe à 5 pages ; teaser plus lisible.
+- **07/12/2026** : nouveau lobby dans le camion, couleurs des joueurs, Cuisto refait, cinématique d'arrivée du camion, option Pixelisation.
+- **07/12/2026** : nouvelles créatures au 3e étage.
+- **06/12/2026** : ouverture du site du jeu, du document de design et du code source partagé.
+
+## Suivre le jeu
+
+- **Twitch** : [twitch.tv/Antho_Off](https://www.twitch.tv/Antho_Off) (le développement en direct)
+- **YouTube** : [youtube.com/@Royale_Antho](https://www.youtube.com/@Royale_Antho)
+- **Steam** : ![Liste de souhaits Steam : bientôt](https://img.shields.io/badge/Steam-liste%20de%20souhaits%20bient%C3%B4t-555?logo=steam) (le bouton sera activé quand la page Steam existera)
 
 ---
 

@@ -65,6 +65,12 @@ Chaque nuit, le client confie **3 missions bonus** tirées au hasard : ramener u
 - **Armoires, placards, dessous de lits** : on s'y cache avec E et on regarde dehors à travers les fentes.
 - Caché, on n'est plus vu. Mais on peut toujours être **entendu**.
 
+### Entre joueurs
+- **Dégâts entre joueurs** : un coup de poing, de bâton ou d'épée blesse un ami, mais modérément (5 à 15 PV sur 100). L'hôte peut les **désactiver** dans le lobby.
+
+### Les réglages audio
+- Chacun choisit son **micro** dans les options et règle le **volume des voix** à part du volume du jeu.
+
 ### La mort
 - Un joueur mort regarde ses amis et peut parler avec les autres morts.
 - Il revient à la vie à la boutique. Si **toute l'équipe** meurt, le chariot est perdu.

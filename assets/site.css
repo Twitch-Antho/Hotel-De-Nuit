@@ -124,6 +124,16 @@ footer .small { font-size: 13px; }
   .gallery { grid-template-columns: 1fr 1fr; }
   .hint { display: none; }
 }
+/* Trailer complet à venir */
+.soon { margin: 18px 0 0; padding: 14px 18px; border: 1px dashed var(--line); background: var(--bg2); color: var(--muted); font-size: 15px; text-align: center; }
+.soon strong { color: var(--text); }
+
+/* Suivre le jeu */
+.follow-links { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+.btn.disabled { border-color: var(--line); color: var(--muted); background: transparent; cursor: not-allowed; opacity: .6; }
+.btn.disabled:hover { background: transparent; color: var(--muted); }
+.follow-note { text-align: center; color: var(--muted); font-size: 14px; margin: 18px 0 0; }
+
 @media (max-width: 560px) {
   .steps, .cards, .floors, .teasers { grid-template-columns: 1fr; }
 }
