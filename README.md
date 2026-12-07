@@ -81,7 +81,7 @@ Nouveautés récentes :
 
 ## Suivre le jeu
 
-- **Twitch** : [twitch.tv/Antho_Off](https://www.twitch.tv/Antho_Off) (le développement en direct)
+- **Twitch** : [twitch.tv/Antho_Off](https://www.twitch.tv/twitch_antho_off) (le développement en direct)
 - **YouTube** : [youtube.com/@Royale_Antho](https://www.youtube.com/@Royale_Antho)
 - **Steam** : ![Liste de souhaits Steam : bientôt](https://img.shields.io/badge/Steam-liste%20de%20souhaits%20bient%C3%B4t-555?logo=steam) (le bouton sera activé quand la page Steam existera)
 
