@@ -66,6 +66,7 @@ Le [teaser](assets/trailer.mp4) (15 s) montre les bases : l'arrivée en camion, 
 **Trailer complet (1 min) : bientôt.**
 
 Nouveautés récentes :
+- un **nouveau menu principal** : la rue sous la pluie, l'enseigne néon qui grésille, ton badge d'employé, et la caméra qui entre dans le camion quand tu lances une partie ;
 - une courte cinématique quand le camion arrive devant l'hôtel, puis quand l'équipe en descend ;
 - de nouvelles créatures au 3e étage ;
 - une option **Pixelisation** (style rétro) dans les réglages Image ;
@@ -73,6 +74,10 @@ Nouveautés récentes :
 - le carnet de l'équipe de nuit, à la boutique, garde une page pour chaque étage.
 
 ## Journal de développement
+
+- **08/12/2026** : nouveau menu principal (même identité que le site : Cinzel et Inter), rue mouillée sous la pluie, actus du jeu, statut Steam, entrée directe dans le camion du lobby.
+
+  <img src="assets/img/menu.jpg" alt="Le nouveau menu principal" width="100%">
 
 - **07/12/2026** : nouvel étage prêt pour la V1, avec un but différent ; le carnet de l'équipe de nuit passe à 5 pages ; teaser plus lisible.
 - **07/12/2026** : nouveau lobby dans le camion, couleurs des joueurs, Cuisto refait, cinématique d'arrivée du camion, option Pixelisation.
