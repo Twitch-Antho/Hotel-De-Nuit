@@ -7,7 +7,7 @@
 **Un jeu d'horreur coopératif, de 1 à 4 joueurs.**<br>
 Fouillez un vieil hôtel la nuit, remplissez le chariot… et revenez vivants.
 
-[**Voir le site du jeu**](https://twitch-antho.github.io/Hotel-De-Nuit/) · [Le design du jeu](DESIGN.md) · [Le code source partagé](code-source/)
+[**Voir le site du jeu**](https://twitch-antho.github.io/Hotel-De-Nuit/) · [Le design du jeu](DESIGN.md) · [Le code source partagé](code-source/) · [**Rejoindre le Discord**](https://discord.com/invite/ad7aMevNMx)
 
 ![Unity 6](https://img.shields.io/badge/Unity-6-222?logo=unity) ![Coop 1-4](https://img.shields.io/badge/coop-1%20à%204%20joueurs-8a1c1c) ![Statut](https://img.shields.io/badge/statut-en%20développement-c9a14a)
 
@@ -86,6 +86,7 @@ Nouveautés récentes :
 
 ## Suivre le jeu
 
+- **Discord** : [rejoindre le serveur](https://discord.com/invite/ad7aMevNMx) (discuter du jeu, suivre les nouveautés)
 - **Twitch** : [twitch.tv/Antho_Off](https://www.twitch.tv/twitch_antho_off) (le développement en direct)
 - **YouTube** : [youtube.com/@Royale_Antho](https://www.youtube.com/@Royale_Antho)
 - **Steam** : ![Liste de souhaits Steam : bientôt](https://img.shields.io/badge/Steam-liste%20de%20souhaits%20bient%C3%B4t-555?logo=steam) (le bouton sera activé quand la page Steam existera)
