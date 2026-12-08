@@ -13,7 +13,7 @@ Pour les streamers, les vidéastes et la presse. Tout ce dossier peut être util
 | **Sortie** | Prévue en 2028 |
 | **Développeur** | Antho |
 | **Site** | https://twitch-antho.github.io/Hotel-De-Nuit/ |
-| **Twitch** | https://www.twitch.tv/Antho_Off |
+| **Twitch** | https://www.twitch.tv/twitch_antho_off |
 | **YouTube** | https://www.youtube.com/@Royale_Antho |
 
 ## Description courte

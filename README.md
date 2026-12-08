@@ -87,7 +87,7 @@ Nouveautés récentes :
 ## Suivre le jeu
 
 - **Discord** : [rejoindre le serveur](https://discord.com/invite/ad7aMevNMx) (discuter du jeu, suivre les nouveautés)
-- **Twitch** : [twitch.tv/Antho_Off](https://www.twitch.tv/twitch_antho_off) (le développement en direct)
+- **Twitch** : [twitch.tv/twitch_antho_off](https://www.twitch.tv/twitch_antho_off) (le développement en direct)
 - **YouTube** : [youtube.com/@Royale_Antho](https://www.youtube.com/@Royale_Antho)
 - **Steam** : ![Liste de souhaits Steam : bientôt](https://img.shields.io/badge/Steam-liste%20de%20souhaits%20bient%C3%B4t-555?logo=steam) (le bouton sera activé quand la page Steam existera)
 
