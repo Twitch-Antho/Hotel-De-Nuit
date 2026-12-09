@@ -75,6 +75,7 @@ Nouveautés récentes :
 
 ## Journal de développement
 
+- **09/12/2026** : un nouvel étage est en construction, après ceux de la V1 : des bureaux plongés dans le noir, et quelqu'un qui écoute. Un nouveau document à lire, et deux nouvelles pages dans le carnet de l'équipe de nuit.
 - **08/12/2026** : nouveau menu principal (même identité que le site : Cinzel et Inter), rue mouillée sous la pluie, actus du jeu, statut Steam, entrée directe dans le camion du lobby.
 
   <img src="assets/img/menu.jpg" alt="Le nouveau menu principal" width="100%">
