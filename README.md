@@ -19,7 +19,7 @@ Fouillez un vieil hôtel la nuit, remplissez le chariot… et revenez vivants.
 
 Vous êtes des récupérateurs déguisés en déménageurs. Un mystérieux client vous envoie, de nuit, dans un hôtel abandonné depuis des années. Il paie pour tout ce que vous ramenez : chandeliers, montres, tableaux, matériaux… et parfois des objets bien plus étranges.
 
-Mais l'hôtel n'est pas vide. Il faut **fouiller sans bruit**, garder sa **lampe** chargée, se **cacher** quand quelque chose approche, et ramener le **chariot** au point de départ. Plus vous descendez dans les étages, plus les nuits sont longues.
+Mais l'hôtel n'est pas vide. Il faut **fouiller sans bruit**, garder sa **lampe** chargée, se **cacher** quand quelque chose approche, et ramener le **chariot** au point de départ. Plus vous avancez dans les étages, plus les nuits sont longues.
 
 <table>
 <tr>
