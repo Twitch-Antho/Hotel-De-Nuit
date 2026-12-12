@@ -79,6 +79,7 @@ Nouveautés récentes :
 - **09/12/2026 (soir)** : encore un étage, des ateliers sur trois niveaux, avec un vieux monte-charge qu'il faut équilibrer pour faire passer le chariot. Ne vous fiez pas aux mannequins.
 - **10/12/2026** : les étages les plus récents ont reçu de vraies textures (béton, papier peint, plâtre, sciure), des toiles d'araignée et du désordre au sol. Et un nouvel étage : une séance de cinéma qui ne s'est jamais terminée. Restez assis, et surtout, ne faites pas de bruit.
 - **10/12/2026 (soir)** : merci pour les retours de test ! Un étage trop dur a été rééquilibré, un code introuvable a enfin tous ses chiffres, un étage un peu vide a gagné un deuxième occupant (bien plus grand)... et pendant que vous attendez vos amis dans le camion, vous pouvez maintenant descendre régler vos comptes en duel dans la cour. Et quand un objet tombe, vous voyez exactement combien il vient de vous coûter.
+- **12/12/2026** : le dernier étage de l'hôtel est construit. Un vieux théâtre, un fantôme qui ne résiste jamais à la lumière des projecteurs... et un piège à monter tous ensemble avec les moyens du bord. Ce qui se passe ensuite, on ne vous le dira pas. Mais après, jetez un œil à la salle serveur.
 - **08/12/2026** : nouveau menu principal (même identité que le site : Cinzel et Inter), rue mouillée sous la pluie, actus du jeu, statut Steam, entrée directe dans le camion du lobby.
 
   <img src="assets/img/menu.jpg" alt="Le nouveau menu principal" width="100%">
