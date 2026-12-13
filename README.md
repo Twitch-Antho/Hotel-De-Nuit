@@ -75,22 +75,28 @@ Nouveautés récentes :
 
 ## Journal de développement
 
-- **09/12/2026** : un nouvel étage est en construction, après ceux de la V1 : des bureaux plongés dans le noir, et quelqu'un qui écoute. Un nouveau document à lire, et deux nouvelles pages dans le carnet de l'équipe de nuit.
-- **09/12/2026 (soir)** : encore un étage, des ateliers sur trois niveaux, avec un vieux monte-charge qu'il faut équilibrer pour faire passer le chariot. Ne vous fiez pas aux mannequins.
-- **10/12/2026** : les étages les plus récents ont reçu de vraies textures (béton, papier peint, plâtre, sciure), des toiles d'araignée et du désordre au sol. Et un nouvel étage : une séance de cinéma qui ne s'est jamais terminée. Restez assis, et surtout, ne faites pas de bruit.
-- **10/12/2026 (soir)** : merci pour les retours de test ! Un étage trop dur a été rééquilibré, un code introuvable a enfin tous ses chiffres, un étage un peu vide a gagné un deuxième occupant (bien plus grand)... et pendant que vous attendez vos amis dans le camion, vous pouvez maintenant descendre régler vos comptes en duel dans la cour. Et quand un objet tombe, vous voyez exactement combien il vient de vous coûter.
-- **12/12/2026** : le dernier étage de l'hôtel est construit. Un vieux théâtre, un fantôme qui ne résiste jamais à la lumière des projecteurs... et un piège à monter tous ensemble avec les moyens du bord. Ce qui se passe ensuite, on ne vous le dira pas. Mais après, jetez un œil à la salle serveur.
-- **12/12/2026 (soir)** : l'écran de jeu a été allégé, pour mieux voir dans le noir. Moins de texte en permanence, des annonces plus courtes, et tout le détail (étage, caisse, chariot, missions, dernières annonces) sur la touche **Tab** maintenue. Dans le camion, les textes qui se chevauchaient sous le bouton PRÊT sont remis en place.
-- **13/12/2026** : le jeu a été testé de bout en bout, plusieurs fois de suite. Au passage : la progression entre les étages est corrigée, chaque énigme des derniers étages rapporte maintenant un bout de carte, et certains habitants de l'hôtel ont pris la mauvaise habitude de vous suivre du regard... quand vous ne les regardez pas.
+Les nouveautés les plus récentes sont en haut. Un résumé termine chaque mois.
+
+### Décembre 2026
+
 - **13/12/2026 (soir)** : nouvelle tenue pour les gardes de l'étage habité. Ils tiennent maintenant leur lanterne bien haut... et ce que la lanterne éclaire, ils le voient. Ils frappent aux portes pendant leur ronde. Les clients endormis, eux, ont le sommeil léger : faites du bruit, et ils se redressent dans leur lit.
+- **13/12/2026** : le jeu a été testé de bout en bout, plusieurs fois de suite. Au passage : la progression entre les étages est corrigée, chaque énigme des derniers étages rapporte maintenant un bout de carte, et certains habitants de l'hôtel ont pris la mauvaise habitude de vous suivre du regard... quand vous ne les regardez pas.
+- **12/12/2026 (soir)** : l'écran de jeu a été allégé, pour mieux voir dans le noir. Moins de texte en permanence, des annonces plus courtes, et tout le détail (étage, caisse, chariot, missions, dernières annonces) sur la touche **Tab** maintenue. Dans le camion, les textes qui se chevauchaient sous le bouton PRÊT sont remis en place.
+- **12/12/2026** : le dernier étage de l'hôtel est construit. Un vieux théâtre, un fantôme qui ne résiste jamais à la lumière des projecteurs... et un piège à monter tous ensemble avec les moyens du bord. Ce qui se passe ensuite, on ne vous le dira pas. Mais après, jetez un œil à la salle serveur.
+- **10/12/2026 (soir)** : merci pour les retours de test ! Un étage trop dur a été rééquilibré, un code introuvable a enfin tous ses chiffres, un étage un peu vide a gagné un deuxième occupant (bien plus grand)... et pendant que vous attendez vos amis dans le camion, vous pouvez maintenant descendre régler vos comptes en duel dans la cour. Et quand un objet tombe, vous voyez exactement combien il vient de vous coûter.
+- **10/12/2026** : les étages les plus récents ont reçu de vraies textures (béton, papier peint, plâtre, sciure), des toiles d'araignée et du désordre au sol. Et un nouvel étage : une séance de cinéma qui ne s'est jamais terminée. Restez assis, et surtout, ne faites pas de bruit.
+- **09/12/2026 (soir)** : encore un étage, des ateliers sur trois niveaux, avec un vieux monte-charge qu'il faut équilibrer pour faire passer le chariot. Ne vous fiez pas aux mannequins.
+- **09/12/2026** : un nouvel étage est en construction, après ceux de la V1 : des bureaux plongés dans le noir, et quelqu'un qui écoute. Un nouveau document à lire, et deux nouvelles pages dans le carnet de l'équipe de nuit.
 - **08/12/2026** : nouveau menu principal (même identité que le site : Cinzel et Inter), rue mouillée sous la pluie, actus du jeu, statut Steam, entrée directe dans le camion du lobby.
 
   <img src="assets/img/menu.jpg" alt="Le nouveau menu principal" width="100%">
 
-- **07/12/2026** : nouvel étage prêt pour la V1, avec un but différent ; le carnet de l'équipe de nuit passe à 5 pages ; teaser plus lisible.
-- **07/12/2026** : nouveau lobby dans le camion, couleurs des joueurs, Cuisto refait, cinématique d'arrivée du camion, option Pixelisation.
-- **07/12/2026** : nouvelles créatures au 3e étage.
+- **07/12/2026** : nouveau lobby dans le camion, couleurs des joueurs, Cuisto refait, cinématique d'arrivée du camion, option Pixelisation. Nouvelles créatures au 3e étage. Un nouvel étage prêt pour la V1, avec un but différent ; le carnet de l'équipe de nuit passe à 5 pages ; teaser plus lisible.
 - **06/12/2026** : ouverture du site du jeu, du document de design et du code source partagé.
+
+> **Résumé de décembre 2026**
+>
+> Le mois où l'hôtel a pris forme. Le site, le document de design et le code partagé ont ouvert. Le jeu a reçu un nouveau menu, un lobby dans le camion avec les couleurs des joueurs, une cinématique d'arrivée, un mode duel et une option Pixelisation. L'hôtel s'est agrandi jusqu'à son dernier étage, avec des bureaux, des ateliers, un cinéma et un théâtre, tous habités par de nouvelles créatures. Fin de mois : de vraies textures, un écran de jeu plus léger, une partie testée de bout en bout, et des gardes et clients bien plus inquiétants à l'étage habité.
 
 ## Suivre le jeu
 
