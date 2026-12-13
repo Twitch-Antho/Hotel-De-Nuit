@@ -79,7 +79,7 @@ Les nouveautés les plus récentes sont en haut. Un résumé termine chaque mois
 
 ### Décembre 2026
 
-- **13/12/2026 (soir)** : nouvelle tenue pour les gardes de l'étage habité. Ils tiennent maintenant leur lanterne bien haut... et ce que la lanterne éclaire, ils le voient. Ils frappent aux portes pendant leur ronde. Les clients endormis, eux, ont le sommeil léger : faites du bruit, et ils se redressent dans leur lit.
+- **13/12/2026 (soir)** : nouvelle tenue pour les gardes de l'étage habité. Ils tiennent maintenant leur lanterne bien haut... et ce que la lanterne éclaire, ils le voient. Ils frappent aux portes pendant leur ronde. Les clients endormis, eux, ont le sommeil léger : faites du bruit, et ils se redressent dans leur lit. Le soir même, l'étage a aussi reçu ses vrais sons : le trousseau de clés qui tinte, les coups frappés aux portes... et un cri qu'on entend de très loin. Le soir mÃªme, l'Ã©tage a aussi reÃ§u ses vrais sons : le trousseau de clÃ©s qui tinte, les coups frappÃ©s aux portes... et un cri qu'on entend de trÃ¨s loin.
 - **13/12/2026** : le jeu a été testé de bout en bout, plusieurs fois de suite. Au passage : la progression entre les étages est corrigée, chaque énigme des derniers étages rapporte maintenant un bout de carte, et certains habitants de l'hôtel ont pris la mauvaise habitude de vous suivre du regard... quand vous ne les regardez pas.
 - **12/12/2026 (soir)** : l'écran de jeu a été allégé, pour mieux voir dans le noir. Moins de texte en permanence, des annonces plus courtes, et tout le détail (étage, caisse, chariot, missions, dernières annonces) sur la touche **Tab** maintenue. Dans le camion, les textes qui se chevauchaient sous le bouton PRÊT sont remis en place.
 - **12/12/2026** : le dernier étage de l'hôtel est construit. Un vieux théâtre, un fantôme qui ne résiste jamais à la lumière des projecteurs... et un piège à monter tous ensemble avec les moyens du bord. Ce qui se passe ensuite, on ne vous le dira pas. Mais après, jetez un œil à la salle serveur.
@@ -96,7 +96,7 @@ Les nouveautés les plus récentes sont en haut. Un résumé termine chaque mois
 
 > **Résumé de décembre 2026**
 >
-> Le mois où l'hôtel a pris forme. Le site, le document de design et le code partagé ont ouvert. Le jeu a reçu un nouveau menu, un lobby dans le camion avec les couleurs des joueurs, une cinématique d'arrivée, un mode duel et une option Pixelisation. L'hôtel s'est agrandi jusqu'à son dernier étage, avec des bureaux, des ateliers, un cinéma et un théâtre, tous habités par de nouvelles créatures. Fin de mois : de vraies textures, un écran de jeu plus léger, une partie testée de bout en bout, et des gardes et clients bien plus inquiétants à l'étage habité.
+> Le mois où l'hôtel a pris forme. Le site, le document de design et le code partagé ont ouvert. Le jeu a reçu un nouveau menu, un lobby dans le camion avec les couleurs des joueurs, une cinématique d'arrivée, un mode duel et une option Pixelisation. L'hôtel s'est agrandi jusqu'à son dernier étage, avec des bureaux, des ateliers, un cinéma et un théâtre, tous habités par de nouvelles créatures. Fin de mois : de vraies textures, un écran de jeu plus léger, une partie testée de bout en bout, et des gardes et clients bien plus inquiétants à l'étage habité, avec leurs propres sons.
 
 ## Suivre le jeu
 
