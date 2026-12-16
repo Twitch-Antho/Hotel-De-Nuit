@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/img/facade.jpg" alt="La façade de l'Hôtel de Nuit" width="100%">
+<img src="assets/img/facade.jpg" alt="La façade du Minuit Palace, le premier hôtel du jeu" width="100%">
 
 # HÔTEL DE NUIT
 
