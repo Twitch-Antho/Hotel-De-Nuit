@@ -1,0 +1,429 @@
+{
+ "monstre": "Araignee",
+ "note": "body = rotation [tangage, lacet, roulis] ; bodyPos = décalage en m ; abdomen = taille (1 = normal) ; jaw = ouverture 8 à 42° ; pattesAvantL/R = rotation des 2 pattes avant ; pattesRepliees = 0 (ouvertes, tes pattes automatiques) à 1 (toutes repliées contre le corps), un champ en plus.",
+ "animations": {
+  "Repos": {
+   "duree": 3.0,
+   "boucle": true,
+   "note": "L'abdomen respire (+6 %), la mâchoire mâchonne à peine, une patte avant tâte le vide puis se repose.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "body": [
+      0,
+      0,
+      0
+     ],
+     "bodyPos": [
+      0,
+      0,
+      0
+     ],
+     "abdomen": 1.0,
+     "jaw": 8,
+     "pattesAvantL": [
+      0,
+      0,
+      0
+     ],
+     "pattesAvantR": [
+      0,
+      0,
+      0
+     ],
+     "pattesRepliees": 0.0
+    },
+    {
+     "t": 0.9,
+     "courbe": "lisse",
+     "abdomen": 1.06,
+     "jaw": 11,
+     "pattesAvantL": [
+      -35,
+      10,
+      0
+     ]
+    },
+    {
+     "t": 1.4,
+     "courbe": "lisse",
+     "pattesAvantL": [
+      -20,
+      -5,
+      0
+     ]
+    },
+    {
+     "t": 1.8,
+     "courbe": "lisse",
+     "pattesAvantL": [
+      -38,
+      12,
+      0
+     ]
+    },
+    {
+     "t": 2.3,
+     "courbe": "lisse",
+     "abdomen": 1.0,
+     "jaw": 8,
+     "pattesAvantL": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 3.0,
+     "courbe": "lisse",
+     "body": [
+      0,
+      0,
+      0
+     ],
+     "bodyPos": [
+      0,
+      0,
+      0
+     ],
+     "abdomen": 1.0,
+     "jaw": 8,
+     "pattesAvantL": [
+      0,
+      0,
+      0
+     ],
+     "pattesAvantR": [
+      0,
+      0,
+      0
+     ],
+     "pattesRepliees": 0.0
+    }
+   ]
+  },
+  "Repere": {
+   "duree": 0.6,
+   "boucle": false,
+   "note": "Tout se fige net (0,25 s sans un mouvement), puis la tête pivote vers le joueur et la mâchoire s'ouvre grand.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "net",
+     "body": [
+      0,
+      0,
+      0
+     ],
+     "bodyPos": [
+      0,
+      0,
+      0
+     ],
+     "abdomen": 1.0,
+     "jaw": 8,
+     "pattesAvantL": [
+      0,
+      0,
+      0
+     ],
+     "pattesAvantR": [
+      0,
+      0,
+      0
+     ],
+     "pattesRepliees": 0.0
+    },
+    {
+     "t": 0.25,
+     "courbe": "lisse",
+     "body": [
+      0,
+      0,
+      0
+     ],
+     "bodyPos": [
+      0,
+      0,
+      0
+     ],
+     "abdomen": 1.0,
+     "jaw": 8,
+     "pattesAvantL": [
+      0,
+      0,
+      0
+     ],
+     "pattesAvantR": [
+      0,
+      0,
+      0
+     ],
+     "pattesRepliees": 0.0
+    },
+    {
+     "t": 0.45,
+     "courbe": "claque",
+     "body": [
+      10,
+      40,
+      0
+     ],
+     "jaw": 30,
+     "abdomen": 1.08
+    },
+    {
+     "t": 0.6,
+     "courbe": "lisse",
+     "jaw": 42
+    }
+   ]
+  },
+  "Chute": {
+   "duree": 0.5,
+   "boucle": false,
+   "impact": 0.5,
+   "note": "Au bout de son fil, pattes repliées, tête en bas ; toutes les pattes s'ouvrent d'un coup à 0,42 s, juste avant de toucher.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "body": [
+      80,
+      0,
+      0
+     ],
+     "bodyPos": [
+      0,
+      0,
+      0
+     ],
+     "abdomen": 1.0,
+     "jaw": 14,
+     "pattesAvantL": [
+      0,
+      0,
+      0
+     ],
+     "pattesAvantR": [
+      0,
+      0,
+      0
+     ],
+     "pattesRepliees": 1.0
+    },
+    {
+     "t": 0.4,
+     "courbe": "lisse",
+     "body": [
+      85,
+      0,
+      0
+     ],
+     "bodyPos": [
+      0,
+      0,
+      0
+     ],
+     "abdomen": 1.0,
+     "jaw": 20,
+     "pattesAvantL": [
+      0,
+      0,
+      0
+     ],
+     "pattesAvantR": [
+      0,
+      0,
+      0
+     ],
+     "pattesRepliees": 1.0
+    },
+    {
+     "t": 0.42,
+     "courbe": "net",
+     "pattesRepliees": 0.0,
+     "jaw": 42,
+     "pattesAvantL": [
+      -60,
+      20,
+      0
+     ],
+     "pattesAvantR": [
+      -60,
+      -20,
+      0
+     ]
+    },
+    {
+     "t": 0.5,
+     "courbe": "lisse",
+     "body": [
+      60,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "Morsure": {
+   "duree": 0.8,
+   "boucle": false,
+   "impact": 0.25,
+   "note": "Les pattes avant se referment sur le joueur, la mâchoire claque deux fois (0,25 et 0,55 s).",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "body": [
+      0,
+      0,
+      0
+     ],
+     "bodyPos": [
+      0,
+      0,
+      0
+     ],
+     "abdomen": 1.0,
+     "jaw": 42,
+     "pattesAvantL": [
+      -50,
+      20,
+      0
+     ],
+     "pattesAvantR": [
+      -50,
+      -20,
+      0
+     ],
+     "pattesRepliees": 0.0
+    },
+    {
+     "t": 0.25,
+     "courbe": "claque",
+     "jaw": 8,
+     "pattesAvantL": [
+      -70,
+      -15,
+      0
+     ],
+     "pattesAvantR": [
+      -70,
+      15,
+      0
+     ]
+    },
+    {
+     "t": 0.4,
+     "courbe": "lisse",
+     "jaw": 42
+    },
+    {
+     "t": 0.55,
+     "courbe": "claque",
+     "jaw": 8
+    },
+    {
+     "t": 0.8,
+     "courbe": "lisse",
+     "jaw": 14
+    }
+   ]
+  },
+  "Fuite": {
+   "duree": 0.7,
+   "boucle": false,
+   "note": "Frappée : elle se recroqueville d'un coup, puis détale de travers (en crabe, sur le côté).",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "body": [
+      0,
+      0,
+      0
+     ],
+     "bodyPos": [
+      0,
+      0,
+      0
+     ],
+     "abdomen": 1.0,
+     "jaw": 8,
+     "pattesAvantL": [
+      0,
+      0,
+      0
+     ],
+     "pattesAvantR": [
+      0,
+      0,
+      0
+     ],
+     "pattesRepliees": 0.0
+    },
+    {
+     "t": 0.12,
+     "courbe": "claque",
+     "body": [
+      0,
+      0,
+      25
+     ],
+     "bodyPos": [
+      0,
+      0.05,
+      0
+     ],
+     "abdomen": 0.85,
+     "jaw": 30,
+     "pattesAvantL": [
+      -80,
+      0,
+      0
+     ],
+     "pattesAvantR": [
+      -80,
+      0,
+      0
+     ],
+     "pattesRepliees": 0.8
+    },
+    {
+     "t": 0.3,
+     "courbe": "lisse",
+     "pattesRepliees": 0.8
+    },
+    {
+     "t": 0.7,
+     "courbe": "lisse",
+     "body": [
+      0,
+      70,
+      0
+     ],
+     "bodyPos": [
+      0.6,
+      0,
+      0
+     ],
+     "abdomen": 1.0,
+     "jaw": 12,
+     "pattesAvantL": [
+      0,
+      0,
+      0
+     ],
+     "pattesAvantR": [
+      0,
+      0,
+      0
+     ],
+     "pattesRepliees": 0.0
+    }
+   ]
+  }
+ }
+}

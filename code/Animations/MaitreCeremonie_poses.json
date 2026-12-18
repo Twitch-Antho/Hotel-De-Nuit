@@ -1,0 +1,2252 @@
+{
+ "monstre": "MaitreCeremonie",
+ "taille": 1.95,
+ "note": "« pelvis » = rotation de TOUT le corps autour du bassin [tangage, lacet, roulis] (champ nouveau : s'il n'existe pas, tournez l'objet racine). Tangage −90 = couché sur le dos. Champs en plus : « chapeau » = tete | vol | sol | main ; « canne » = main | lachee ; « lampe » = intensité de la lampe-visage (0 à 1, courbe net = clignotement).",
+ "animations": {
+  "Chute": {
+   "duree": 1.3,
+   "boucle": false,
+   "impact": 1.05,
+   "son": "Maitre_Chute_Banane (à 0,00)",
+   "note": "Le pied se prend dans la ficelle (0,10), vol plané à plat ventre (0,25), un pied se pose sur la banane (0,55), les jambes partent vers le ciel (0,75), il retombe sur le dos (1,05) et rebondit une fois. Il avance de 2,2 m : à la fin, avancez la racine de 2,2 m et remettez pelvisPos z à 0. Le chapeau s'envole à 0,30, touche le sol à 0,90 et roule (Chapeau_Roule à 0,95).",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "torso": [
+      20,
+      0,
+      0
+     ],
+     "head": [
+      -5,
+      0,
+      0
+     ],
+     "hipL": [
+      -35,
+      0,
+      0
+     ],
+     "kneeL": [
+      40,
+      0,
+      0
+     ],
+     "hipR": [
+      20,
+      0,
+      0
+     ],
+     "kneeR": [
+      30,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -40,
+      0,
+      -10
+     ],
+     "elbowL": [
+      -70,
+      0,
+      0
+     ],
+     "shoulderR": [
+      30,
+      0,
+      10
+     ],
+     "elbowR": [
+      -60,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      0
+     ],
+     "chapeau": "tete",
+     "canne": "main",
+     "lampe": 1
+    },
+    {
+     "t": 0.1,
+     "courbe": "claque",
+     "hipR": [
+      35,
+      0,
+      0
+     ],
+     "kneeR": [
+      70,
+      0,
+      0
+     ],
+     "torso": [
+      45,
+      0,
+      0
+     ],
+     "head": [
+      -25,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -120,
+      0,
+      -40
+     ],
+     "shoulderR": [
+      -60,
+      0,
+      50
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      0.15
+     ],
+     "canne": "lachee"
+    },
+    {
+     "t": 0.25,
+     "courbe": "lisse",
+     "pelvis": [
+      70,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0.25,
+      0.7
+     ],
+     "torso": [
+      10,
+      0,
+      0
+     ],
+     "head": [
+      -40,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -165,
+      0,
+      -15
+     ],
+     "elbowL": [
+      -5,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -165,
+      0,
+      15
+     ],
+     "elbowR": [
+      -5,
+      0,
+      0
+     ],
+     "hipL": [
+      15,
+      0,
+      0
+     ],
+     "kneeL": [
+      40,
+      0,
+      0
+     ],
+     "hipR": [
+      15,
+      0,
+      0
+     ],
+     "kneeR": [
+      40,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.3,
+     "courbe": "lisse",
+     "chapeau": "vol"
+    },
+    {
+     "t": 0.5,
+     "courbe": "lisse",
+     "pelvis": [
+      40,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0.05,
+      1.4
+     ],
+     "hipL": [
+      -60,
+      0,
+      0
+     ],
+     "kneeL": [
+      20,
+      0,
+      0
+     ],
+     "hipR": [
+      10,
+      0,
+      0
+     ],
+     "kneeR": [
+      60,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.55,
+     "courbe": "claque",
+     "pelvis": [
+      10,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      1.55
+     ],
+     "hipL": [
+      -20,
+      0,
+      0
+     ],
+     "kneeL": [
+      5,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.75,
+     "courbe": "lisse",
+     "pelvis": [
+      -55,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0.25,
+      1.9
+     ],
+     "hipL": [
+      -110,
+      0,
+      0
+     ],
+     "kneeL": [
+      0,
+      0,
+      0
+     ],
+     "hipR": [
+      -80,
+      0,
+      0
+     ],
+     "kneeR": [
+      30,
+      0,
+      0
+     ],
+     "torso": [
+      -10,
+      0,
+      0
+     ],
+     "head": [
+      20,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -200,
+      0,
+      -30
+     ],
+     "elbowL": [
+      -20,
+      0,
+      0
+     ],
+     "shoulderR": [
+      20,
+      0,
+      40
+     ],
+     "elbowR": [
+      -20,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.9,
+     "courbe": "lisse",
+     "chapeau": "sol"
+    },
+    {
+     "t": 0.95,
+     "courbe": "lisse",
+     "pelvis": [
+      -85,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      -0.35,
+      2.1
+     ],
+     "hipL": [
+      -70,
+      0,
+      0
+     ],
+     "kneeL": [
+      20,
+      0,
+      0
+     ],
+     "hipR": [
+      -70,
+      0,
+      0
+     ],
+     "kneeR": [
+      20,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -90,
+      0,
+      -80
+     ],
+     "shoulderR": [
+      -90,
+      0,
+      80
+     ]
+    },
+    {
+     "t": 1.05,
+     "courbe": "claque",
+     "pelvis": [
+      -90,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      -0.74,
+      2.2
+     ],
+     "torso": [
+      -4,
+      0,
+      0
+     ],
+     "head": [
+      -8,
+      0,
+      0
+     ],
+     "hipL": [
+      -40,
+      0,
+      0
+     ],
+     "kneeL": [
+      35,
+      0,
+      0
+     ],
+     "hipR": [
+      -12,
+      0,
+      0
+     ],
+     "kneeR": [
+      8,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -90,
+      0,
+      -80
+     ],
+     "elbowL": [
+      -20,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -90,
+      0,
+      80
+     ],
+     "elbowR": [
+      -20,
+      0,
+      0
+     ],
+     "lampe": 0.3
+    },
+    {
+     "t": 1.15,
+     "courbe": "lisse",
+     "pelvisPos": [
+      0,
+      -0.68,
+      2.2
+     ],
+     "hipL": [
+      -55,
+      0,
+      0
+     ],
+     "hipR": [
+      -30,
+      0,
+      0
+     ],
+     "lampe": 1
+    },
+    {
+     "t": 1.3,
+     "courbe": "lisse",
+     "pelvis": [
+      -90,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      -0.74,
+      2.2
+     ],
+     "torso": [
+      -4,
+      0,
+      0
+     ],
+     "head": [
+      -8,
+      0,
+      0
+     ],
+     "hipL": [
+      -40,
+      0,
+      0
+     ],
+     "kneeL": [
+      35,
+      0,
+      0
+     ],
+     "hipR": [
+      -12,
+      0,
+      0
+     ],
+     "kneeR": [
+      8,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -90,
+      0,
+      -80
+     ],
+     "elbowL": [
+      -20,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -90,
+      0,
+      80
+     ],
+     "elbowR": [
+      -20,
+      0,
+      0
+     ],
+     "lampe": 0.6
+    }
+   ]
+  },
+  "AuSol": {
+   "duree": 2.0,
+   "boucle": true,
+   "note": "Sonné sur le dos tant que la cage n'est pas tombée (3 s max dans le jeu). La tête roule de gauche à droite, un doigt se lève pour protester puis retombe. La lampe-visage baisse et remonte.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "pelvis": [
+      -90,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      -0.74,
+      0
+     ],
+     "torso": [
+      -4,
+      0,
+      0
+     ],
+     "head": [
+      -8,
+      0,
+      0
+     ],
+     "hipL": [
+      -40,
+      0,
+      0
+     ],
+     "kneeL": [
+      35,
+      0,
+      0
+     ],
+     "hipR": [
+      -12,
+      0,
+      0
+     ],
+     "kneeR": [
+      8,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -90,
+      0,
+      -80
+     ],
+     "elbowL": [
+      -20,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -90,
+      0,
+      80
+     ],
+     "elbowR": [
+      -20,
+      0,
+      0
+     ],
+     "lampe": 0.6
+    },
+    {
+     "t": 0.5,
+     "courbe": "lisse",
+     "head": [
+      -8,
+      22,
+      0
+     ]
+    },
+    {
+     "t": 0.9,
+     "courbe": "lisse",
+     "shoulderR": [
+      -60,
+      0,
+      40
+     ],
+     "elbowR": [
+      -60,
+      0,
+      0
+     ],
+     "lampe": 0.9
+    },
+    {
+     "t": 1.1,
+     "courbe": "net",
+     "lampe": 0.4
+    },
+    {
+     "t": 1.3,
+     "courbe": "lisse",
+     "shoulderR": [
+      -90,
+      0,
+      80
+     ],
+     "elbowR": [
+      -20,
+      0,
+      0
+     ],
+     "head": [
+      -8,
+      -20,
+      0
+     ]
+    },
+    {
+     "t": 2.0,
+     "courbe": "lisse",
+     "head": [
+      -8,
+      0,
+      0
+     ],
+     "lampe": 0.6
+    }
+   ]
+  },
+  "Pris": {
+   "duree": 1.6,
+   "boucle": false,
+   "impact": 0,
+   "son": "Cage_Chute : l'impact du son est à 0,45 s, lancez donc le son 0,45 s AVANT cette animation (au moment où le levier est tiré).",
+   "note": "La cage vient de tomber sur lui. Sursaut (0), il s'assoit d'un coup (0,35), regarde à gauche, à droite (les barreaux !), se relève et attrape les barreaux (1,6). Enchaîner sur CageBoucle.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "claque",
+     "pelvis": [
+      -90,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      -0.74,
+      0
+     ],
+     "torso": [
+      -4,
+      0,
+      0
+     ],
+     "head": [
+      -8,
+      0,
+      0
+     ],
+     "hipL": [
+      -40,
+      0,
+      0
+     ],
+     "kneeL": [
+      35,
+      0,
+      0
+     ],
+     "hipR": [
+      -12,
+      0,
+      0
+     ],
+     "kneeR": [
+      8,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -90,
+      0,
+      -80
+     ],
+     "elbowL": [
+      -20,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -90,
+      0,
+      80
+     ],
+     "elbowR": [
+      -20,
+      0,
+      0
+     ],
+     "lampe": 1
+    },
+    {
+     "t": 0.08,
+     "courbe": "claque",
+     "pelvisPos": [
+      0,
+      -0.62,
+      0
+     ],
+     "shoulderL": [
+      -170,
+      0,
+      -30
+     ],
+     "shoulderR": [
+      -170,
+      0,
+      30
+     ]
+    },
+    {
+     "t": 0.35,
+     "courbe": "claque",
+     "pelvis": [
+      -5,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      -0.8,
+      0
+     ],
+     "torso": [
+      10,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ],
+     "hipL": [
+      -90,
+      0,
+      0
+     ],
+     "kneeL": [
+      0,
+      0,
+      0
+     ],
+     "hipR": [
+      -90,
+      0,
+      0
+     ],
+     "kneeR": [
+      0,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -20,
+      0,
+      -20
+     ],
+     "elbowL": [
+      -10,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -20,
+      0,
+      20
+     ],
+     "elbowR": [
+      -10,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.6,
+     "courbe": "net",
+     "head": [
+      0,
+      -45,
+      0
+     ]
+    },
+    {
+     "t": 0.85,
+     "courbe": "net",
+     "head": [
+      0,
+      45,
+      0
+     ]
+    },
+    {
+     "t": 1.2,
+     "courbe": "lisse",
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      -0.45,
+      0
+     ],
+     "torso": [
+      30,
+      0,
+      0
+     ],
+     "hipL": [
+      -80,
+      0,
+      0
+     ],
+     "kneeL": [
+      100,
+      0,
+      0
+     ],
+     "hipR": [
+      -10,
+      0,
+      0
+     ],
+     "kneeR": [
+      100,
+      0,
+      0
+     ],
+     "head": [
+      -10,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.6,
+     "courbe": "lisse",
+     "torso": [
+      10,
+      0,
+      0
+     ],
+     "head": [
+      -4,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -95,
+      0,
+      -22
+     ],
+     "elbowL": [
+      -70,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -95,
+      0,
+      22
+     ],
+     "elbowR": [
+      -70,
+      0,
+      0
+     ],
+     "hipL": [
+      0,
+      0,
+      0
+     ],
+     "hipR": [
+      0,
+      0,
+      0
+     ],
+     "kneeL": [
+      0,
+      0,
+      0
+     ],
+     "kneeR": [
+      0,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      0
+     ],
+     "lampe": 1
+    }
+   ]
+  },
+  "CageBoucle": {
+   "duree": 8.0,
+   "boucle": true,
+   "note": "Tant que la police n'est pas là. 0–1,8 s : il secoue les barreaux (à-coups « claque »). 2,0 s : il se recoiffe. 2,6 s : il veut soulever son chapeau pour saluer… il n'en a plus (main sur la tête vide). 3,0 s : révérence quand même, il attend des applaudissements. 3,8 s : rien. Il se retourne et s'assoit par terre, genoux remontés, dos aux joueurs, bras croisés. 5,4 s : il jette un œil par-dessus l'épaule, se retourne vite (5,8). La lampe clignote pendant toute la bouderie. 7,0–8,0 s : il revient aux barreaux.",
+   "sons": [
+    [
+     0.1,
+     "Cage_Barreaux_1"
+    ],
+    [
+     1.0,
+     "Cage_Barreaux_2"
+    ],
+    [
+     3.7,
+     "Maitre_Plainte_1"
+    ],
+    [
+     4.4,
+     "Maitre_Lampe_Clignote (boucle, arrêt à 7,0)"
+    ],
+    [
+     5.85,
+     "Maitre_Plainte_2"
+    ]
+   ],
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "torso": [
+      10,
+      0,
+      0
+     ],
+     "head": [
+      -4,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -95,
+      0,
+      -22
+     ],
+     "elbowL": [
+      -70,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -95,
+      0,
+      22
+     ],
+     "elbowR": [
+      -70,
+      0,
+      0
+     ],
+     "hipL": [
+      0,
+      0,
+      0
+     ],
+     "hipR": [
+      0,
+      0,
+      0
+     ],
+     "kneeL": [
+      0,
+      0,
+      0
+     ],
+     "kneeR": [
+      0,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      0
+     ],
+     "lampe": 1
+    },
+    {
+     "t": 0.15,
+     "courbe": "claque",
+     "pelvisPos": [
+      0,
+      0,
+      0.06
+     ],
+     "torso": [
+      16,
+      0,
+      0
+     ],
+     "elbowL": [
+      -45,
+      0,
+      0
+     ],
+     "elbowR": [
+      -45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.45,
+     "courbe": "claque",
+     "pelvisPos": [
+      0,
+      0,
+      -0.04
+     ],
+     "torso": [
+      4,
+      0,
+      0
+     ],
+     "elbowL": [
+      -95,
+      0,
+      0
+     ],
+     "elbowR": [
+      -95,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.75,
+     "courbe": "claque",
+     "pelvisPos": [
+      0,
+      0,
+      0.06
+     ],
+     "torso": [
+      16,
+      0,
+      0
+     ],
+     "elbowL": [
+      -45,
+      0,
+      0
+     ],
+     "elbowR": [
+      -45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.05,
+     "courbe": "claque",
+     "pelvisPos": [
+      0,
+      0,
+      -0.04
+     ],
+     "torso": [
+      4,
+      0,
+      0
+     ],
+     "elbowL": [
+      -95,
+      0,
+      0
+     ],
+     "elbowR": [
+      -95,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.35,
+     "courbe": "claque",
+     "pelvisPos": [
+      0,
+      0,
+      0.06
+     ],
+     "torso": [
+      16,
+      0,
+      0
+     ],
+     "elbowL": [
+      -45,
+      0,
+      0
+     ],
+     "elbowR": [
+      -45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.65,
+     "courbe": "claque",
+     "pelvisPos": [
+      0,
+      0,
+      -0.04
+     ],
+     "torso": [
+      4,
+      0,
+      0
+     ],
+     "elbowL": [
+      -95,
+      0,
+      0
+     ],
+     "elbowR": [
+      -95,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.95,
+     "courbe": "lisse",
+     "torso": [
+      10,
+      0,
+      0
+     ],
+     "head": [
+      -4,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -95,
+      0,
+      -22
+     ],
+     "elbowL": [
+      -70,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -95,
+      0,
+      22
+     ],
+     "elbowR": [
+      -70,
+      0,
+      0
+     ],
+     "hipL": [
+      0,
+      0,
+      0
+     ],
+     "hipR": [
+      0,
+      0,
+      0
+     ],
+     "kneeL": [
+      0,
+      0,
+      0
+     ],
+     "kneeR": [
+      0,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 2.3,
+     "courbe": "lisse",
+     "pelvisPos": [
+      0,
+      0,
+      -0.35
+     ],
+     "shoulderL": [
+      -140,
+      0,
+      -20
+     ],
+     "elbowL": [
+      -120,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -30,
+      0,
+      10
+     ],
+     "elbowR": [
+      -30,
+      0,
+      0
+     ],
+     "torso": [
+      0,
+      0,
+      0
+     ],
+     "head": [
+      -6,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 2.7,
+     "courbe": "lisse",
+     "shoulderL": [
+      -20,
+      0,
+      -6
+     ],
+     "elbowL": [
+      -15,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -160,
+      0,
+      20
+     ],
+     "elbowR": [
+      -115,
+      0,
+      0
+     ],
+     "head": [
+      -10,
+      10,
+      0
+     ]
+    },
+    {
+     "t": 2.85,
+     "courbe": "net",
+     "head": [
+      25,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 3.15,
+     "courbe": "lisse",
+     "torso": [
+      58,
+      0,
+      0
+     ],
+     "head": [
+      22,
+      0,
+      0
+     ],
+     "hipL": [
+      -12,
+      0,
+      0
+     ],
+     "kneeL": [
+      14,
+      0,
+      0
+     ],
+     "hipR": [
+      22,
+      0,
+      0
+     ],
+     "kneeR": [
+      6,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -25,
+      0,
+      -55
+     ],
+     "elbowL": [
+      -10,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -85,
+      0,
+      35
+     ],
+     "elbowR": [
+      -25,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 3.65,
+     "courbe": "lisse",
+     "torso": [
+      55,
+      0,
+      0
+     ],
+     "head": [
+      10,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 3.85,
+     "courbe": "net",
+     "head": [
+      -15,
+      0,
+      0
+     ],
+     "torso": [
+      30,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 4.4,
+     "courbe": "lisse",
+     "pelvis": [
+      0,
+      180,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      -0.86,
+      0
+     ],
+     "torso": [
+      18,
+      0,
+      0
+     ],
+     "head": [
+      22,
+      0,
+      0
+     ],
+     "hipL": [
+      -125,
+      0,
+      -12
+     ],
+     "kneeL": [
+      135,
+      0,
+      0
+     ],
+     "hipR": [
+      -125,
+      0,
+      12
+     ],
+     "kneeR": [
+      135,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -30,
+      0,
+      22
+     ],
+     "elbowL": [
+      -100,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -30,
+      0,
+      -22
+     ],
+     "elbowR": [
+      -100,
+      0,
+      0
+     ],
+     "lampe": 0.8
+    },
+    {
+     "t": 4.7,
+     "courbe": "net",
+     "lampe": 0.2
+    },
+    {
+     "t": 4.8,
+     "courbe": "net",
+     "lampe": 0.8
+    },
+    {
+     "t": 5.0,
+     "courbe": "lisse",
+     "torso": [
+      18,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 5.4,
+     "courbe": "lisse",
+     "head": [
+      10,
+      -55,
+      0
+     ]
+    },
+    {
+     "t": 5.75,
+     "courbe": "lisse",
+     "head": [
+      10,
+      -55,
+      0
+     ]
+    },
+    {
+     "t": 5.85,
+     "courbe": "claque",
+     "head": [
+      28,
+      15,
+      0
+     ],
+     "lampe": 0.2
+    },
+    {
+     "t": 6.0,
+     "courbe": "net",
+     "lampe": 0.8
+    },
+    {
+     "t": 6.4,
+     "courbe": "lisse",
+     "torso": [
+      12,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6.6,
+     "courbe": "net",
+     "lampe": 0.1
+    },
+    {
+     "t": 6.7,
+     "courbe": "net",
+     "lampe": 0.8
+    },
+    {
+     "t": 7.0,
+     "courbe": "lisse",
+     "pelvis": [
+      0,
+      180,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      -0.86,
+      0
+     ],
+     "torso": [
+      18,
+      0,
+      0
+     ],
+     "head": [
+      22,
+      0,
+      0
+     ],
+     "hipL": [
+      -125,
+      0,
+      -12
+     ],
+     "kneeL": [
+      135,
+      0,
+      0
+     ],
+     "hipR": [
+      -125,
+      0,
+      12
+     ],
+     "kneeR": [
+      135,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -30,
+      0,
+      22
+     ],
+     "elbowL": [
+      -100,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -30,
+      0,
+      -22
+     ],
+     "elbowR": [
+      -100,
+      0,
+      0
+     ],
+     "lampe": 1
+    },
+    {
+     "t": 7.5,
+     "courbe": "lisse",
+     "pelvis": [
+      0,
+      90,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      -0.4,
+      0
+     ],
+     "torso": [
+      30,
+      0,
+      0
+     ],
+     "hipL": [
+      -80,
+      0,
+      0
+     ],
+     "kneeL": [
+      100,
+      0,
+      0
+     ],
+     "hipR": [
+      -20,
+      0,
+      0
+     ],
+     "kneeR": [
+      110,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8.0,
+     "courbe": "lisse",
+     "torso": [
+      10,
+      0,
+      0
+     ],
+     "head": [
+      -4,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -95,
+      0,
+      -22
+     ],
+     "elbowL": [
+      -70,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -95,
+      0,
+      22
+     ],
+     "elbowR": [
+      -70,
+      0,
+      0
+     ],
+     "hipL": [
+      0,
+      0,
+      0
+     ],
+     "hipR": [
+      0,
+      0,
+      0
+     ],
+     "kneeL": [
+      0,
+      0,
+      0
+     ],
+     "kneeR": [
+      0,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "SeDebat": {
+   "duree": 1.6,
+   "boucle": true,
+   "note": "Cinématique police, sortie de l'hôtel. Tenu par les bras, il se tortille : le buste tourne par à-coups, une jambe donne un petit coup de pied dans le vide, puis l'autre.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "torso": [
+      -5,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ],
+     "shoulderL": [
+      20,
+      0,
+      -20
+     ],
+     "elbowL": [
+      -60,
+      0,
+      0
+     ],
+     "shoulderR": [
+      20,
+      0,
+      20
+     ],
+     "elbowR": [
+      -60,
+      0,
+      0
+     ],
+     "hipL": [
+      0,
+      0,
+      0
+     ],
+     "hipR": [
+      0,
+      0,
+      0
+     ],
+     "kneeL": [
+      0,
+      0,
+      0
+     ],
+     "kneeR": [
+      0,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.2,
+     "courbe": "claque",
+     "torso": [
+      -5,
+      28,
+      0
+     ],
+     "head": [
+      0,
+      30,
+      0
+     ],
+     "hipL": [
+      -45,
+      0,
+      0
+     ],
+     "kneeL": [
+      60,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.5,
+     "courbe": "lisse",
+     "hipL": [
+      0,
+      0,
+      0
+     ],
+     "kneeL": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.8,
+     "courbe": "claque",
+     "torso": [
+      -5,
+      -28,
+      0
+     ],
+     "head": [
+      0,
+      -30,
+      0
+     ],
+     "hipR": [
+      -45,
+      0,
+      0
+     ],
+     "kneeR": [
+      60,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.1,
+     "courbe": "lisse",
+     "hipR": [
+      0,
+      0,
+      0
+     ],
+     "kneeR": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.6,
+     "courbe": "lisse",
+     "torso": [
+      -5,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "Pedale": {
+   "duree": 0.8,
+   "boucle": true,
+   "note": "Porté par le col par le Brigadier : soulevé de 25 cm, les jambes pédalent dans le vide, les bras moulinent. Racine collée à la main droite du Brigadier.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "torso": [
+      -6,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -120,
+      0,
+      -40
+     ],
+     "elbowL": [
+      -30,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -20,
+      0,
+      40
+     ],
+     "elbowR": [
+      -30,
+      0,
+      0
+     ],
+     "hipL": [
+      -60,
+      0,
+      0
+     ],
+     "hipR": [
+      0,
+      0,
+      0
+     ],
+     "kneeL": [
+      90,
+      0,
+      0
+     ],
+     "kneeR": [
+      20,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0.25,
+      0
+     ]
+    },
+    {
+     "t": 0.4,
+     "courbe": "lisse",
+     "hipL": [
+      0,
+      0,
+      0
+     ],
+     "kneeL": [
+      20,
+      0,
+      0
+     ],
+     "hipR": [
+      -60,
+      0,
+      0
+     ],
+     "kneeR": [
+      90,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -20,
+      0,
+      -40
+     ],
+     "shoulderR": [
+      -120,
+      0,
+      40
+     ]
+    },
+    {
+     "t": 0.8,
+     "courbe": "lisse",
+     "hipL": [
+      -60,
+      0,
+      0
+     ],
+     "kneeL": [
+      90,
+      0,
+      0
+     ],
+     "hipR": [
+      0,
+      0,
+      0
+     ],
+     "kneeR": [
+      20,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -120,
+      0,
+      -40
+     ],
+     "shoulderR": [
+      -20,
+      0,
+      40
+     ]
+    }
+   ]
+  },
+  "Replique": {
+   "duree": 2.8,
+   "boucle": false,
+   "impact": 2.35,
+   "note": "Devant les portes du fourgon, main de l'agent sur la tête. Il se redresse, doigt vers le ciel, et lance sa réplique (0,6 → 1,9). La main de l'agent fait glisser son chapeau (2,0), qui tombe dans la flaque (2,35). Il se fige, bouche ouverte, en regardant le chapeau.",
+   "sons": [
+    [
+     0.6,
+     "réplique (voix)"
+    ],
+    [
+     2.35,
+     "Police_Chapeau_Flaque"
+    ]
+   ],
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "torso": [
+      22,
+      0,
+      0
+     ],
+     "head": [
+      25,
+      0,
+      0
+     ],
+     "shoulderL": [
+      0,
+      0,
+      -4
+     ],
+     "elbowL": [
+      -8,
+      0,
+      0
+     ],
+     "shoulderR": [
+      0,
+      0,
+      4
+     ],
+     "elbowR": [
+      -8,
+      0,
+      0
+     ],
+     "hipL": [
+      0,
+      0,
+      0
+     ],
+     "hipR": [
+      0,
+      0,
+      0
+     ],
+     "kneeL": [
+      0,
+      0,
+      0
+     ],
+     "kneeR": [
+      0,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      0
+     ],
+     "chapeau": "tete"
+    },
+    {
+     "t": 0.4,
+     "courbe": "lisse",
+     "head": [
+      10,
+      35,
+      0
+     ]
+    },
+    {
+     "t": 0.6,
+     "courbe": "claque",
+     "torso": [
+      -10,
+      25,
+      0
+     ],
+     "head": [
+      -12,
+      20,
+      0
+     ],
+     "shoulderR": [
+      -160,
+      0,
+      15
+     ],
+     "elbowR": [
+      -8,
+      0,
+      0
+     ],
+     "shoulderL": [
+      10,
+      0,
+      -20
+     ],
+     "elbowL": [
+      -90,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.3,
+     "courbe": "lisse",
+     "shoulderR": [
+      -150,
+      0,
+      15
+     ],
+     "elbowR": [
+      -18,
+      0,
+      0
+     ],
+     "head": [
+      -15,
+      25,
+      0
+     ]
+    },
+    {
+     "t": 1.9,
+     "courbe": "lisse",
+     "shoulderR": [
+      -160,
+      0,
+      15
+     ],
+     "elbowR": [
+      -8,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 2.0,
+     "courbe": "lisse",
+     "chapeau": "vol"
+    },
+    {
+     "t": 2.1,
+     "courbe": "claque",
+     "head": [
+      50,
+      10,
+      0
+     ],
+     "torso": [
+      25,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -60,
+      0,
+      20
+     ],
+     "elbowR": [
+      -20,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -50,
+      0,
+      -20
+     ],
+     "elbowL": [
+      -20,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 2.35,
+     "courbe": "lisse",
+     "chapeau": "sol"
+    },
+    {
+     "t": 2.8,
+     "courbe": "lisse",
+     "head": [
+      55,
+      10,
+      0
+     ],
+     "torso": [
+      30,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "BoudeFenetre": {
+   "duree": 3.0,
+   "boucle": true,
+   "note": "Seule la tête est visible derrière la petite vitre arrière du fourgon : joue écrasée contre la vitre, il boude, puis tourne la tête vers le chapeau resté dans la flaque.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "head": [
+      5,
+      -20,
+      12
+     ]
+    },
+    {
+     "t": 1.5,
+     "courbe": "lisse",
+     "head": [
+      10,
+      -25,
+      15
+     ]
+    },
+    {
+     "t": 2.2,
+     "courbe": "lisse",
+     "head": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "t": 3.0,
+     "courbe": "lisse",
+     "head": [
+      5,
+      -20,
+      12
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,823 @@
+{
+ "monstre": "Equipe",
+ "taille": 1.75,
+ "note": "Animations des déménageurs pendant les cinématiques. « pelvis » = rotation de TOUT le corps autour du bassin [tangage, lacet, roulis] (champ nouveau : s'il n'existe pas, tournez l'objet racine). Tangage −90 = couché sur le dos. « lampe » = 0 éteinte, 1 allumée (lampe torche dans la main droite).",
+ "animations": {
+  "Cabine": {
+   "duree": 2.0,
+   "boucle": true,
+   "note": "Assis sur le banc dans la caisse du camion. Deux secousses (nid-de-poule) : tout le corps saute, la tête suit avec un retard de 0,08 s. Décalez chaque joueur de 0,05 s pour qu'ils ne bougent pas pareil.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "torso": [
+      8,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -30,
+      0,
+      -10
+     ],
+     "elbowL": [
+      -60,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -30,
+      0,
+      10
+     ],
+     "elbowR": [
+      -60,
+      0,
+      0
+     ],
+     "hipL": [
+      -90,
+      0,
+      0
+     ],
+     "hipR": [
+      -90,
+      0,
+      0
+     ],
+     "kneeL": [
+      90,
+      0,
+      0
+     ],
+     "kneeR": [
+      90,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      -0.42,
+      0
+     ],
+     "lampe": 0
+    },
+    {
+     "t": 0.4,
+     "courbe": "claque",
+     "pelvisPos": [
+      0,
+      -0.36,
+      0
+     ],
+     "head": [
+      -6,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.48,
+     "courbe": "lisse",
+     "head": [
+      12,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.6,
+     "courbe": "lisse",
+     "pelvisPos": [
+      0,
+      -0.42,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.3,
+     "courbe": "claque",
+     "pelvisPos": [
+      0,
+      -0.38,
+      0
+     ],
+     "torso": [
+      2,
+      0,
+      4
+     ],
+     "head": [
+      -4,
+      0,
+      6
+     ]
+    },
+    {
+     "t": 1.38,
+     "courbe": "lisse",
+     "head": [
+      8,
+      0,
+      -4
+     ]
+    },
+    {
+     "t": 1.5,
+     "courbe": "lisse",
+     "pelvisPos": [
+      0,
+      -0.42,
+      0
+     ],
+     "torso": [
+      8,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 2.0,
+     "courbe": "lisse",
+     "torso": [
+      8,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -30,
+      0,
+      -10
+     ],
+     "elbowL": [
+      -60,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -30,
+      0,
+      10
+     ],
+     "elbowR": [
+      -60,
+      0,
+      0
+     ],
+     "hipL": [
+      -90,
+      0,
+      0
+     ],
+     "hipR": [
+      -90,
+      0,
+      0
+     ],
+     "kneeL": [
+      90,
+      0,
+      0
+     ],
+     "kneeR": [
+      90,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      -0.42,
+      0
+     ]
+    }
+   ]
+  },
+  "Saut": {
+   "duree": 0.9,
+   "boucle": false,
+   "impact": 0.5,
+   "note": "Saut depuis le plancher du camion (1,0 m) sur le trottoir : bras écartés, réception genoux pliés (0,5), on se redresse.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "torso": [
+      20,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ],
+     "shoulderL": [
+      0,
+      0,
+      -4
+     ],
+     "elbowL": [
+      -8,
+      0,
+      0
+     ],
+     "shoulderR": [
+      0,
+      0,
+      4
+     ],
+     "elbowR": [
+      -8,
+      0,
+      0
+     ],
+     "hipL": [
+      -30,
+      0,
+      0
+     ],
+     "hipR": [
+      -30,
+      0,
+      0
+     ],
+     "kneeL": [
+      50,
+      0,
+      0
+     ],
+     "kneeR": [
+      50,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      1.0,
+      0
+     ]
+    },
+    {
+     "t": 0.25,
+     "courbe": "lisse",
+     "pelvisPos": [
+      0,
+      1.05,
+      0.5
+     ],
+     "torso": [
+      0,
+      0,
+      0
+     ],
+     "hipL": [
+      -10,
+      0,
+      0
+     ],
+     "kneeL": [
+      20,
+      0,
+      0
+     ],
+     "hipR": [
+      -10,
+      0,
+      0
+     ],
+     "kneeR": [
+      20,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -60,
+      0,
+      -60
+     ],
+     "shoulderR": [
+      -60,
+      0,
+      60
+     ]
+    },
+    {
+     "t": 0.5,
+     "courbe": "claque",
+     "pelvisPos": [
+      0,
+      -0.2,
+      1.0
+     ],
+     "torso": [
+      30,
+      0,
+      0
+     ],
+     "hipL": [
+      -60,
+      0,
+      0
+     ],
+     "kneeL": [
+      80,
+      0,
+      0
+     ],
+     "hipR": [
+      -60,
+      0,
+      0
+     ],
+     "kneeR": [
+      80,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -40,
+      0,
+      -30
+     ],
+     "shoulderR": [
+      -40,
+      0,
+      30
+     ]
+    },
+    {
+     "t": 0.9,
+     "courbe": "lisse",
+     "torso": [
+      2,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ],
+     "shoulderL": [
+      0,
+      0,
+      -4
+     ],
+     "elbowL": [
+      -8,
+      0,
+      0
+     ],
+     "shoulderR": [
+      0,
+      0,
+      4
+     ],
+     "elbowR": [
+      -8,
+      0,
+      0
+     ],
+     "hipL": [
+      0,
+      0,
+      0
+     ],
+     "hipR": [
+      0,
+      0,
+      0
+     ],
+     "kneeL": [
+      0,
+      0,
+      0
+     ],
+     "kneeR": [
+      0,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      1.0
+     ]
+    }
+   ]
+  },
+  "AllumeLampe": {
+   "duree": 1.0,
+   "boucle": false,
+   "impact": 0.45,
+   "son": "Lampe_Torche_On_1…4 à 0,45 (un fichier différent par joueur)",
+   "note": "La lampe pend au bout du bras, il la remonte devant la poitrine, clic (0,45) : la lumière jaillit, il la braque devant lui (vers l'hôtel). Lancez-la avec 0,2 s d'écart entre les joueurs : les lampes s'allument une à une.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "torso": [
+      2,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ],
+     "shoulderL": [
+      0,
+      0,
+      -4
+     ],
+     "elbowL": [
+      -8,
+      0,
+      0
+     ],
+     "shoulderR": [
+      0,
+      0,
+      4
+     ],
+     "elbowR": [
+      -8,
+      0,
+      0
+     ],
+     "hipL": [
+      0,
+      0,
+      0
+     ],
+     "hipR": [
+      0,
+      0,
+      0
+     ],
+     "kneeL": [
+      0,
+      0,
+      0
+     ],
+     "kneeR": [
+      0,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      0
+     ],
+     "lampe": 0
+    },
+    {
+     "t": 0.3,
+     "courbe": "lisse",
+     "shoulderR": [
+      -70,
+      0,
+      10
+     ],
+     "elbowR": [
+      -100,
+      0,
+      0
+     ],
+     "head": [
+      25,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.45,
+     "courbe": "net",
+     "lampe": 1
+    },
+    {
+     "t": 0.55,
+     "courbe": "claque",
+     "head": [
+      10,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.0,
+     "courbe": "lisse",
+     "shoulderR": [
+      -80,
+      0,
+      5
+     ],
+     "elbowR": [
+      -20,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "Escorte": {
+   "duree": 1.2,
+   "boucle": true,
+   "note": "Deux joueurs tiennent Valcourt par un bras chacun (main gauche ou droite selon le côté), en marchant au pas.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "torso": [
+      2,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ],
+     "shoulderL": [
+      -40,
+      0,
+      20
+     ],
+     "elbowL": [
+      -90,
+      0,
+      0
+     ],
+     "shoulderR": [
+      0,
+      0,
+      4
+     ],
+     "elbowR": [
+      -8,
+      0,
+      0
+     ],
+     "hipL": [
+      -22,
+      0,
+      0
+     ],
+     "hipR": [
+      15,
+      0,
+      0
+     ],
+     "kneeL": [
+      15,
+      0,
+      0
+     ],
+     "kneeR": [
+      20,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.6,
+     "courbe": "lisse",
+     "hipL": [
+      15,
+      0,
+      0
+     ],
+     "kneeL": [
+      20,
+      0,
+      0
+     ],
+     "hipR": [
+      -22,
+      0,
+      0
+     ],
+     "kneeR": [
+      15,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.2,
+     "courbe": "lisse",
+     "hipL": [
+      -22,
+      0,
+      0
+     ],
+     "kneeL": [
+      15,
+      0,
+      0
+     ],
+     "hipR": [
+      15,
+      0,
+      0
+     ],
+     "kneeR": [
+      20,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "Salut": {
+   "duree": 1.4,
+   "boucle": true,
+   "note": "Grand au revoir au fourgon qui part : bras tendu en l'air, la main balaie de gauche à droite.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "torso": [
+      2,
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ],
+     "shoulderL": [
+      0,
+      0,
+      -4
+     ],
+     "elbowL": [
+      -8,
+      0,
+      0
+     ],
+     "shoulderR": [
+      -170,
+      0,
+      40
+     ],
+     "elbowR": [
+      -20,
+      0,
+      0
+     ],
+     "hipL": [
+      0,
+      0,
+      0
+     ],
+     "hipR": [
+      0,
+      0,
+      0
+     ],
+     "kneeL": [
+      0,
+      0,
+      0
+     ],
+     "kneeR": [
+      0,
+      0,
+      0
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.35,
+     "courbe": "lisse",
+     "shoulderR": [
+      -170,
+      0,
+      10
+     ],
+     "pelvis": [
+      0,
+      0,
+      -3
+     ]
+    },
+    {
+     "t": 0.7,
+     "courbe": "lisse",
+     "shoulderR": [
+      -170,
+      0,
+      40
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.05,
+     "courbe": "lisse",
+     "shoulderR": [
+      -170,
+      0,
+      10
+     ],
+     "pelvis": [
+      0,
+      0,
+      -3
+     ]
+    },
+    {
+     "t": 1.4,
+     "courbe": "lisse",
+     "shoulderR": [
+      -170,
+      0,
+      40
+     ],
+     "pelvis": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ }
+}

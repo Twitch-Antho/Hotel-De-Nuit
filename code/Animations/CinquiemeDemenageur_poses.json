@@ -1,0 +1,203 @@
+{
+ "monstre": "CinquiemeDemenageur",
+ "taille": 1.8,
+ "note": "Squelette et modèle du joueur, teinté avec la couleur du joueur imité. Aucune lampe torche allumée.",
+ "animations": {
+  "Attente": {
+   "duree": 3.0,
+   "boucle": true,
+   "note": "Debout, parfaitement immobile, la tête légèrement penchée. Aucune respiration visible.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "torso": [
+      2,
+      0,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      10
+     ],
+     "shoulderL": [
+      0,
+      0,
+      -3
+     ],
+     "shoulderR": [
+      0,
+      0,
+      3
+     ],
+     "elbowL": [
+      -6,
+      0,
+      0
+     ],
+     "elbowR": [
+      -6,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 3.0,
+     "courbe": "lisse",
+     "torso": [
+      2,
+      0,
+      0
+     ],
+     "head": [
+      8,
+      0,
+      10
+     ]
+    }
+   ]
+  },
+  "Salut": {
+   "duree": 1.6,
+   "boucle": true,
+   "note": "Bras droit levé, la main fait 2 petits signes « viens », lents. Le reste du corps ne bouge pas du tout.",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "shoulderR": [
+      -150,
+      0,
+      18
+     ],
+     "elbowR": [
+      -20,
+      0,
+      0
+     ],
+     "head": [
+      6,
+      0,
+      8
+     ]
+    },
+    {
+     "t": 0.4,
+     "courbe": "lisse",
+     "elbowR": [
+      -70,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.8,
+     "courbe": "lisse",
+     "elbowR": [
+      -20,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.2,
+     "courbe": "lisse",
+     "elbowR": [
+      -70,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.6,
+     "courbe": "lisse",
+     "elbowR": [
+      -20,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "Recule": {
+   "style": true,
+   "pas": 0.45,
+   "leve_pied": 0.02,
+   "rebond": 0.0,
+   "balance_bras": 0,
+   "penche": -3,
+   "roulis_bassin": 0,
+   "raideur_genou": 0.9,
+   "vitesse": 1.1,
+   "sens": "arriere",
+   "pose_haut": {
+    "shoulderL": [
+     0,
+     0,
+     -3
+    ],
+    "shoulderR": [
+     0,
+     0,
+     3
+    ],
+    "head": [
+     4,
+     0,
+     0
+    ]
+   },
+   "note": "Il recule sans se retourner, le visage toujours vers le joueur, jusqu'à la porte la plus proche."
+  },
+  "Disparait": {
+   "duree": 0.8,
+   "boucle": false,
+   "note": "Il pousse la porte du dos et entre dans le noir. La porte se referme doucement à 0,8 s (son Porte_Fermeture).",
+   "cles": [
+    {
+     "t": 0,
+     "courbe": "lisse",
+     "torso": [
+      0,
+      0,
+      0
+     ],
+     "shoulderL": [
+      20,
+      0,
+      -10
+     ],
+     "elbowL": [
+      -10,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.5,
+     "courbe": "lisse",
+     "torso": [
+      -6,
+      0,
+      0
+     ],
+     "pelvisPos": [
+      0,
+      0,
+      -0.4
+     ]
+    },
+    {
+     "t": 0.8,
+     "courbe": "lisse",
+     "pelvisPos": [
+      0,
+      0,
+      -0.8
+     ]
+    }
+   ]
+  }
+ }
+}

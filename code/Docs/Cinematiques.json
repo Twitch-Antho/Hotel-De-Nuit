@@ -1,0 +1,582 @@
+{
+ "note": "Positions en mètres depuis le repère indiqué par plan. « vise » = point regardé. Temps en secondes depuis le début de la cinématique.",
+ "cinematiques": [
+  {
+   "nom": "Arrivée du camion",
+   "duree": 7.2,
+   "passable": "« Maintenir Espace » apparaît à 0,5 s ; on passe quand TOUS les joueurs maintiennent 0,6 s (ou l'hôte seul). Version courte à partir du 2e étage de la même partie : plans 4 à 6 seulement (3,2 s).",
+   "reperes": {
+    "M": "seuil de la porte d'entrée de l'hôtel, au sol. x = le long de la façade, vers la droite quand on regarde l'hôtel depuis la rue ; z = vers la rue (trottoir 0 → 4 m, chaussée 4 → 11 m) ; y = haut. Coin de rue à x = −26.",
+    "T": "repère du camion : centre du plancher de la caisse au bord des portes arrière (1,0 m du sol). z = vers la cabine du conducteur, x = à droite en regardant vers la cabine."
+   },
+   "plans": [
+    {
+     "plan": 1,
+     "debut": 0.0,
+     "fin": 1.6,
+     "duree": 1.6,
+     "nom": "Phares dans la pluie",
+     "repere": "M",
+     "camera": {
+      "position": [
+       -19.0,
+       0.35,
+       9.5
+      ],
+      "vise": [
+       -27.0,
+       1.0,
+       7.5
+      ],
+      "fov": 50
+     },
+     "action": "Le camion tourne au coin (x −34 → −22, sur z 7,5). Ses phares balaient la caméra à 1,0 s (reflets sur la chaussée mouillée). Pluie : particules en traits de 0,3 m, 600 maxi, seulement devant la caméra.",
+     "sons": [
+      {
+       "t": 0.0,
+       "son": "Camion_Moteur (existant, fondu 0,4 s)"
+      },
+      {
+       "t": 0.0,
+       "son": "pluie en boucle (existant)"
+      }
+     ]
+    },
+    {
+     "plan": 2,
+     "debut": 1.6,
+     "fin": 3.0,
+     "duree": 1.4,
+     "nom": "Secousses dans la caisse",
+     "repere": "T",
+     "camera": {
+      "position": [
+       0.0,
+       1.45,
+       0.4
+      ],
+      "vise": [
+       0.0,
+       1.25,
+       5.0
+      ],
+      "fov": 62
+     },
+     "action": "Les 4 joueurs assis sur les bancs (x = ±0,85), anim Cabine lancée à 1,6 s (secousses à 2,0 et 2,9). La lanterne au plafond se balance (±12°) après chaque secousse.",
+     "sons": [
+      {
+       "t": 1.6,
+       "son": "moteur filtré (passe-bas 800 Hz)"
+      },
+      {
+       "t": 2.0,
+       "son": "choc de tôle (existant)"
+      },
+      {
+       "t": 2.9,
+       "son": "choc de tôle, plus faible"
+      }
+     ]
+    },
+    {
+     "plan": 3,
+     "debut": 3.0,
+     "fin": 4.0,
+     "duree": 1.0,
+     "nom": "Il recule",
+     "repere": "M",
+     "camera": {
+      "position": [
+       6.0,
+       0.9,
+       2.0
+      ],
+      "vise": [
+       0.0,
+       1.4,
+       6.5
+      ],
+      "fov": 45
+     },
+     "action": "Le camion recule perpendiculaire à la façade, arrière de z 9 à z 4,2 (arrêt à 3,7). Feux de recul blancs, puis feux stop rouges à 3,6.",
+     "sons": [
+      {
+       "t": 3.0,
+       "son": "bips de recul (existant)"
+      },
+      {
+       "t": 3.62,
+       "son": "Camion_Frein (pschhh à 4,1)"
+      }
+     ]
+    },
+    {
+     "plan": 4,
+     "debut": 4.0,
+     "fin": 5.2,
+     "duree": 1.2,
+     "nom": "Les portes s'ouvrent sur la façade",
+     "repere": "T",
+     "camera": {
+      "position": [
+       0.0,
+       1.6,
+       3.2
+      ],
+      "vise": [
+       0.0,
+       1.8,
+       -6.0
+      ],
+      "fov": 55
+     },
+     "action": "Vue de l'intérieur vers les portes, les joueurs se lèvent (4,3) en silhouette. Les deux battants s'ouvrent de 4,15 à 5,15 et claquent contre la caisse : la façade éclairée et l'enseigne MINUIT PALACE remplissent le cadre.",
+     "sons": [
+      {
+       "t": 4.0,
+       "son": "Camion_Portes_Ouvrent (claquements à 5,15 et 5,30)"
+      }
+     ]
+    },
+    {
+     "plan": 5,
+     "debut": 5.2,
+     "fin": 6.45,
+     "duree": 1.25,
+     "nom": "Les lampes s'allument une à une",
+     "repere": "M",
+     "camera": {
+      "position": [
+       0.6,
+       1.2,
+       1.2
+      ],
+      "vise": [
+       0.0,
+       1.5,
+       5.0
+      ],
+      "fov": 50
+     },
+     "action": "Caméra devant la porte de l'hôtel, face au camion. Saut à 5,20 / 5,25 / 5,30 / 5,35 (réception 0,5 s après). AllumeLampe à 5,50 / 5,65 / 5,80 / 5,95 : les faisceaux frappent la caméra un par un (léger éblouissement).",
+     "sons": [
+      {
+       "t": 5.7,
+       "son": "réceptions sur le trottoir (pas existants)"
+      },
+      {
+       "t": 5.95,
+       "son": "Lampe_Torche_On_1"
+      },
+      {
+       "t": 6.1,
+       "son": "Lampe_Torche_On_2"
+      },
+      {
+       "t": 6.25,
+       "son": "Lampe_Torche_On_3"
+      },
+      {
+       "t": 6.4,
+       "son": "Lampe_Torche_On_4"
+      }
+     ]
+    },
+    {
+     "plan": 6,
+     "debut": 6.45,
+     "fin": 7.2,
+     "duree": 0.75,
+     "nom": "Vers l'enseigne",
+     "repere": "M",
+     "camera": {
+      "position": [
+       0.0,
+       1.6,
+       6.0
+      ],
+      "vise": [
+       0.0,
+       5.5,
+       0.0
+      ],
+      "fov": 48,
+      "mouvement": "monte de y 1,6 à y 2,6 et recule de 0,4 m"
+     },
+     "action": "Derrière l'équipe : 4 faisceaux sur la façade. La caméra monte doucement. À 6,6 : bandeau jaune avec le nom de l'étage (une phrase). Fondu au noir 6,9 → 7,2.",
+     "sons": [
+      {
+       "t": 6.6,
+       "son": "petit accent musical (existant)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Arrestation (fin du Level 10) — SECRET",
+   "duree": 30.0,
+   "passable": "Non passable la première fois ; passable ensuite.",
+   "reperes": {
+    "M": "même repère que le camion : seuil de la porte de l'hôtel. Fourgon garé le long du trottoir (centre z 5,6), arrière à x 1,2, il regarde vers +x. Flaque F : centre (0,1 ; 0 ; 4,7), Ø 1,2 m. Point de chargement L : (0,3 ; 0 ; 5,6), juste derrière les portes arrière."
+   },
+   "plans": [
+    {
+     "plan": 1,
+     "debut": 0.0,
+     "fin": 3.0,
+     "duree": 3.0,
+     "nom": "Le fourgon arrive",
+     "repere": "M",
+     "camera": {
+      "position": [
+       -8.0,
+       0.25,
+       4.4
+      ],
+      "vise": [
+       2.0,
+       0.6,
+       5.6
+      ],
+      "fov": 40
+     },
+     "action": "Caméra au ras du trottoir, la flaque F au premier plan reflète le gyrophare bleu. Le fourgon arrive par −x et s'arrête à 2,4 s.",
+     "sons": [
+      {
+       "t": 0.0,
+       "son": "moteur du fourgon + deux notes de sirène (existant)"
+      },
+      {
+       "t": 2.0,
+       "son": "Camion_Frein (hauteur +2 demi-tons)"
+      }
+     ]
+    },
+    {
+     "plan": 2,
+     "debut": 3.0,
+     "fin": 6.2,
+     "duree": 3.2,
+     "nom": "Les deux agents",
+     "repere": "M",
+     "camera": {
+      "position": [
+       3.5,
+       1.2,
+       1.8
+      ],
+      "vise": [
+       3.8,
+       1.2,
+       6.0
+      ],
+      "fov": 45
+     },
+     "action": "Portières ouvertes à 3,1. Brigadier : Descend à 3,2 (impact 3,7), Ceinture à 4,4. Grand : DescendCogne à 3,4 (se cogne à 4,12). Les deux portières claquent EN MÊME TEMPS à 5,4.",
+     "sons": [
+      {
+       "t": 3.1,
+       "son": "portières (existant)"
+      },
+      {
+       "t": 3.7,
+       "son": "réception lourde"
+      },
+      {
+       "t": 4.12,
+       "son": "bong du képi sur la tôle"
+      },
+      {
+       "t": 5.4,
+       "son": "deux portières en même temps"
+      }
+     ]
+    },
+    {
+     "plan": 3,
+     "debut": 6.2,
+     "fin": 10.0,
+     "duree": 3.8,
+     "nom": "L'équipe sort avec le fantôme",
+     "repere": "M",
+     "camera": {
+      "position": [
+       -3.0,
+       1.5,
+       3.0
+      ],
+      "vise": [
+       0.0,
+       1.3,
+       0.0
+      ],
+      "fov": 45
+     },
+     "action": "Valcourt (costume, lampe éteinte) entre deux joueurs : Escorte pour les joueurs, SeDebat pour lui. Ils avancent de z 0 à z 2,6 (arrêt à 9,0). Les agents arrivent à (1,0 ; 0 ; 3,0) et (−1,0 ; 0 ; 3,2).",
+     "sons": [
+      {
+       "t": 6.2,
+       "son": "porte de l'hôtel (existant)"
+      }
+     ]
+    },
+    {
+     "plan": 4,
+     "debut": 10.0,
+     "fin": 13.6,
+     "duree": 3.6,
+     "nom": "Le démasquage",
+     "repere": "M",
+     "camera": {
+      "position": [
+       1.8,
+       1.5,
+       4.6
+      ],
+      "vise": [
+       0.0,
+       1.6,
+       2.6
+      ],
+      "fov": 35
+     },
+     "action": "Brigadier : Demasque à 10,3, « pop » à 11,2, le visage de Valcourt apparaît. Grand : Carnet à 11,8. Réplique de l'agent 12,0 → 13,5.",
+     "sons": [
+      {
+       "t": 11.2,
+       "son": "pop du masque"
+      },
+      {
+       "t": 11.25,
+       "son": "« Ooooh ! » de l'équipe (option : Arene_Foule_KO_2, −10 dB)"
+      },
+      {
+       "t": 12.0,
+       "son": "voix de l'agent"
+      }
+     ]
+    },
+    {
+     "plan": 5,
+     "debut": 13.6,
+     "fin": 16.6,
+     "duree": 3.0,
+     "nom": "Les menottes",
+     "repere": "M",
+     "camera": {
+      "position": [
+       -1.2,
+       1.3,
+       4.2
+      ],
+      "vise": [
+       0.0,
+       1.0,
+       2.6
+      ],
+      "fov": 38
+     },
+     "action": "Grand : MenottesRate à 13,6. Menotte sur son propre poignet à 14,1, regard caméra à 14,8 (on tient 0,3 s), le Brigadier soupire, deuxième essai réussi à 15,4.",
+     "sons": [
+      {
+       "t": 14.1,
+       "son": "Police_Menottes"
+      },
+      {
+       "t": 14.9,
+       "son": "soupir du Brigadier (voix)"
+      },
+      {
+       "t": 15.4,
+       "son": "Police_Menottes"
+      }
+     ]
+    },
+    {
+     "plan": 6,
+     "debut": 16.6,
+     "fin": 20.0,
+     "duree": 3.4,
+     "nom": "La traversée",
+     "repere": "M",
+     "camera": {
+      "position": [
+       -4.5,
+       1.1,
+       6.8
+      ],
+      "vise": [
+       0.0,
+       1.0,
+       4.5
+      ],
+      "fov": 50
+     },
+     "action": "Brigadier : PorteCol, il soulève Valcourt par le col (Pedale, pieds à 25 cm du sol) et marche jusqu'au point L (arrivée 19,6). L'équipe suit à 1,5 m.",
+     "sons": [
+      {
+       "t": 16.6,
+       "son": "petits pas rapides (pas existants, 0,5 s d'écart)"
+      }
+     ]
+    },
+    {
+     "plan": 7,
+     "debut": 20.0,
+     "fin": 23.4,
+     "duree": 3.4,
+     "nom": "La dernière réplique",
+     "repere": "M",
+     "camera": {
+      "position": [
+       -1.6,
+       1.3,
+       7.4
+      ],
+      "vise": [
+       0.2,
+       1.4,
+       5.4
+      ],
+      "fov": 35
+     },
+     "action": "Valcourt : Replique à 20,2 (réplique de 20,8 à 22,1). Grand : MainTete à 21,2. Le chapeau glisse à 22,2 et tombe dans la flaque à 22,55. Tout le monde se fige et regarde le chapeau : 0,8 s de silence.",
+     "sons": [
+      {
+       "t": 20.8,
+       "son": "réplique de Valcourt"
+      },
+      {
+       "t": 22.55,
+       "son": "Police_Chapeau_Flaque"
+      }
+     ]
+    },
+    {
+     "plan": 8,
+     "debut": 23.4,
+     "fin": 25.6,
+     "duree": 2.2,
+     "nom": "Le chapeau dans la flaque",
+     "repere": "M",
+     "camera": {
+      "position": [
+       0.4,
+       0.15,
+       4.2
+      ],
+      "vise": [
+       0.1,
+       0.05,
+       4.7
+      ],
+      "fov": 30
+     },
+     "action": "Gros plan au ras de l'eau : le chapeau flotte, le gyrophare se reflète. Derrière, flou : on pousse Valcourt dedans, les portes claquent.",
+     "sons": [
+      {
+       "t": 24.0,
+       "son": "Police_Portes_Fourgon (2 claquements, 24,0 et 24,42)"
+      }
+     ]
+    },
+    {
+     "plan": 9,
+     "debut": 25.6,
+     "fin": 30.0,
+     "duree": 4.4,
+     "nom": "Le départ",
+     "repere": "M",
+     "camera": {
+      "position": [
+       -6.0,
+       1.6,
+       1.0
+      ],
+      "vise": [
+       6.0,
+       1.2,
+       5.6
+      ],
+      "fov": 45
+     },
+     "action": "Le fourgon part vers +x à 26,0. Valcourt : BoudeFenetre derrière la vitre arrière. Brigadier : Salut par la fenêtre à 26,2. Équipe : Salut à 26,4 (décalés de 0,15 s). Option : à 28,4 l'hôte ramasse le chapeau. Fondu 29,0 → 30,0 puis le texte actuel.",
+     "sons": [
+      {
+       "t": 26.0,
+       "son": "moteur qui s'éloigne (existant)"
+      },
+      {
+       "t": 28.4,
+       "son": "(option) splash léger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Capture dans la cage (en jeu)",
+   "duree": 2.5,
+   "passable": "Pas une cinématique : le jeu continue. Seul le plan « vu du public » prend la caméra, et seulement à la première capture de la partie.",
+   "reperes": {
+    "C": "centre du point de chute de la cage sur la scène. x = vers la droite vue de la salle (côté cour), z = vers la salle, y = haut. Cage Ø 2,4 m, hauteur 2,6 m, accrochée à 7,0 m."
+   },
+   "plans": [
+    {
+     "plan": 1,
+     "debut": 0.0,
+     "fin": 0.45,
+     "duree": 0.45,
+     "nom": "Le levier",
+     "repere": "C",
+     "camera": {
+      "position": null,
+      "vise": null,
+      "fov": null
+     },
+     "action": "Un joueur tire le levier. La cage tombe des cintres de y 7,0 à 0 en 0,45 s (chute accélérée, pas d'amorti). Son lancé au moment du levier.",
+     "sons": [
+      {
+       "t": 0.0,
+       "son": "Cage_Chute (impact intégré à 0,45)"
+      }
+     ]
+    },
+    {
+     "plan": 2,
+     "debut": 0.45,
+     "fin": 2.45,
+     "duree": 2.0,
+     "nom": "Vu du public",
+     "repere": "C",
+     "camera": {
+      "position": [
+       0.0,
+       1.2,
+       6.5
+      ],
+      "vise": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "fov": 40,
+      "mouvement": "avance de 1,0 m vers la cage (z 6,5 → 5,5)"
+     },
+     "action": "À l'impact : anneau de poussière (Ø 0 → 5 m en 0,6 s, couleur #CDB89A, opacité 0,5 → 0), tremblement de caméra pour les joueurs à moins de 10 m (0,05 m, 0,3 s). Valcourt : Pris à 0,45. Le chapeau est expulsé et roule hors de la cage côté salle (1,2 m, arrêt à 1,4 m du centre). Projecteurs de la scène : un clignement à 0,5. Puis CageBoucle à 2,05.",
+     "sons": [
+      {
+       "t": 0.5,
+       "son": "Chapeau_Roule"
+      },
+      {
+       "t": 2.05,
+       "son": "(CageBoucle : sons dans le fichier de poses)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
