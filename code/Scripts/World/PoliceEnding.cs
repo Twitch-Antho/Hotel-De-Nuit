@@ -19,7 +19,18 @@ namespace HotelDeNuit.World
     /// </summary>
     public class PoliceEnding : MonoBehaviour
     {
-        public const float Duration = 45.5f;
+        public const float Duration = 33.5f;
+
+    // Les 30 secondes de cinématique, puis 3,5 secondes de carton final.
+    const float WalkStart = 6.2f;
+    const float UnmaskAt = 10.3f;
+    const float UnmaskEnd = 13.6f;
+    const float Board = 16.6f;
+    const float DoorsShut = 23.4f;
+    const float VanLeaves = 26f;
+
+    const float FadeOut = 29f;
+    const float CardAt = 30f;
 
         [Tooltip("Modèles inactifs (Level10Builder) : Edmond Valcourt et les deux agents.")]
         public HumanRig valcourtModel;
