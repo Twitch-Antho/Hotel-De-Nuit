@@ -84,12 +84,43 @@ namespace HotelDeNuit.World
         public class Van
         {
             public Transform root, doorLeft, doorRight;
+            public Transform frontDoorLeft, frontDoorRight;
             public Light[] beacons;
             public Renderer[] beaconBulbs;
             public Transform[] wheels;
         }
 
         public static Van PoliceVan(Transform parent)
+            // Portières avant articulées.
+van.frontDoorLeft = Pivot(
+    root,
+    "Portière avant gauche",
+    new Vector3(1.95f, 0f, -1.02f)
+);
+
+Part(
+    PrimitiveType.Cube,
+    "Panneau portière avant gauche",
+    van.frontDoorLeft,
+    new Vector3(0f, 1.15f, 0f),
+    new Vector3(0.85f, 1.35f, 0.08f),
+    white
+);
+
+van.frontDoorRight = Pivot(
+    root,
+    "Portière avant droite",
+    new Vector3(1.95f, 0f, 1.02f)
+);
+
+Part(
+    PrimitiveType.Cube,
+    "Panneau portière avant droite",
+    van.frontDoorRight,
+    new Vector3(0f, 1.15f, 0f),
+    new Vector3(0.85f, 1.35f, 0.08f),
+    white
+);
         {
             var van = new Van();
             var root = new GameObject("Fourgon de police").transform;
