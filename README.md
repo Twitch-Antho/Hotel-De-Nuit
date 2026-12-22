@@ -66,12 +66,10 @@ La [vidéo de lancement](assets/trailer.mp4) (17 s) montre l'équipe qui arrive,
 **Trailer complet (1 min) : bientôt.**
 
 Nouveautés récentes :
-- un **nouveau menu principal** : la rue sous la pluie, l'enseigne néon qui grésille, ton badge d'employé, et la caméra qui entre dans le camion quand tu lances une partie ;
-- une courte cinématique quand le camion arrive devant l'hôtel, puis quand l'équipe en descend ;
-- de nouvelles créatures au 3e étage ;
-- une option **Pixelisation** (style rétro) dans les réglages Image ;
-- un nouvel étage en préparation, avec un but différent des autres ;
-- le carnet de l'équipe de nuit, à la boutique, garde une page pour chaque étage.
+- un **nouveau menu principal**, sous la pluie, devant l'enseigne au néon ;
+- une courte cinématique à l'arrivée du camion devant l'hôtel ;
+- le jeu **en français et en anglais** ;
+- un jeu plus fluide, et une option **Pixelisation** (style rétro) dans les réglages Image.
 
 ## Journal de développement
 
@@ -91,9 +89,9 @@ Un étage pas comme les autres, avec son propre but : le Jardin d'hiver. Le rest
 
 ### Décembre 2026 : l'hôtel prend forme
 
-Le jeu reçoit une grosse mise à jour : nouveaux décors et étages hantés, monstres plus réalistes, nouvelles animations, plus de 130 sons, nouvelles armes et sauvegardes automatiques. Le lobby, le trajet en camion et le mode duel sont améliorés avec une nouvelle arène. Enfin, l'ambiance devient plus immersive et effrayante, avec de nouvelles cinématiques et des secrets à découvrir.
+Un gros mois. L'hôtel est plus beau et plus inquiétant : décors, lumières, animations et sons ont été retravaillés. Le jeu est aussi plus fluide, plus simple à prendre en main, et disponible en français et en anglais.
 
-La fin du mois est consacrée au confort de jeu. Le jeu est nettement plus fluide, surtout dans les grands étages. Chaque cachette a sa propre façon d'y entrer et sa propre vue : armoire, frigo, sous le lit... Le talkie-walkie est plus simple à utiliser, le chariot ne traverse plus les meubles, et chaque objet qui tombe fait son propre bruit. On sort maintenant le talkie de sa poche pour le porter à la bouche, et toute l'équipe voit le geste. Chaque cachette a aussi ses propres sons : la porte du frigo claque, la visière de l'armure retombe...
+Le reste, on vous laisse le découvrir en jeu.
 
 <img src="assets/img/menu.jpg" alt="Le nouveau menu principal" width="100%">
 
