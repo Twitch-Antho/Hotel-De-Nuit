@@ -93,7 +93,7 @@ Un étage pas comme les autres, avec son propre but : le Jardin d'hiver. Le rest
 
 Le jeu reçoit une grosse mise à jour : nouveaux décors et étages hantés, monstres plus réalistes, nouvelles animations, plus de 130 sons, nouvelles armes et sauvegardes automatiques. Le lobby, le trajet en camion et le mode duel sont améliorés avec une nouvelle arène. Enfin, l'ambiance devient plus immersive et effrayante, avec de nouvelles cinématiques et des secrets à découvrir.
 
-La fin du mois est consacrée au confort de jeu. Le jeu est nettement plus fluide, surtout dans les grands étages. Chaque cachette a sa propre façon d'y entrer et sa propre vue : armoire, frigo, sous le lit... Le talkie-walkie est plus simple à utiliser, le chariot ne traverse plus les meubles, et chaque objet qui tombe fait son propre bruit.
+La fin du mois est consacrée au confort de jeu. Le jeu est nettement plus fluide, surtout dans les grands étages. Chaque cachette a sa propre façon d'y entrer et sa propre vue : armoire, frigo, sous le lit... Le talkie-walkie est plus simple à utiliser, le chariot ne traverse plus les meubles, et chaque objet qui tombe fait son propre bruit. On sort maintenant le talkie de sa poche pour le porter à la bouche, et toute l'équipe voit le geste. Chaque cachette a aussi ses propres sons : la porte du frigo claque, la visière de l'armure retombe...
 
 <img src="assets/img/menu.jpg" alt="Le nouveau menu principal" width="100%">
 
