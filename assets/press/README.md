@@ -10,7 +10,7 @@ Pour les streamers, les vidéastes et la presse. Tout ce dossier peut être util
 | **Genre** | Horreur coopérative |
 | **Joueurs** | 1 à 4 (en ligne, chat vocal de proximité) |
 | **Plateforme** | PC (Steam) |
-| **Sortie** | Prévue en 2028 |
+| **Sortie** | Prévue en octobre 2027 |
 | **Développeur** | Antho |
 | **Site** | https://twitch-antho.github.io/Hotel-De-Nuit/ |
 | **Twitch** | https://www.twitch.tv/twitch_antho_off |

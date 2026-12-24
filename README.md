@@ -60,7 +60,7 @@ Le jeu complet (niveaux, créatures, histoire) n'est **pas** publié ici, pour g
 
 ## Statut
 
-En développement, sortie prévue en 2028 sur Steam.
+En développement, sortie prévue en octobre 2027 sur Steam.
 
 La [vidéo de lancement](assets/trailer.mp4) (17 s) montre l'équipe qui arrive, les coulisses du développement, et quelques habitants de l'hôtel.<br>
 **Trailer complet (1 min) : bientôt.**
