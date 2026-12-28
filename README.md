@@ -71,6 +71,7 @@ Nouveautés récentes :
 - le jeu **en français et en anglais** ;
 - le jeu **à la manette** ;
 - un ami peut **rejoindre une partie déjà commencée** ;
+- des **personnages remodelés**, et le jeu qui s'affiche sur votre **profil Discord** ;
 - un jeu plus fluide, et une option **Pixelisation** (style rétro) dans les réglages Image.
 
 ## Journal de développement
@@ -91,7 +92,7 @@ Un étage pas comme les autres, avec son propre but : le Jardin d'hiver. Le rest
 
 ### Décembre 2026 : l'hôtel prend forme
 
-Un gros mois. L'hôtel est plus beau et plus inquiétant : décors, lumières, animations et sons ont été retravaillés. Le jeu est aussi plus fluide, plus simple à prendre en main, et disponible en français et en anglais. Il se joue maintenant à la manette, et un ami peut vous rejoindre en cours de partie.
+Un gros mois. L'hôtel est plus beau et plus inquiétant : décors, lumières, animations et sons ont été retravaillés. Le jeu est aussi plus fluide, plus simple à prendre en main, et disponible en français et en anglais. Il se joue maintenant à la manette, et un ami peut vous rejoindre en cours de partie. Les déménageurs et plusieurs habitants de l'hôtel ont été remodelés.
 
 Le reste, on vous laisse le découvrir en jeu.
 

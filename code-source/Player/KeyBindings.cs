@@ -34,13 +34,6 @@ namespace HotelDeNuit.Player
             Changed = null;
             for (int i = 0; i < Current.Length; i++)
                 Current[i] = (Key)PlayerPrefs.GetInt("hdn_touche_" + (GameAction)i, (int)Defaults[i]);
-            // La lampe est passée quelque temps sur L, puis revenue sur F : un réglage resté sur L (ce défaut-là) revient à F.
-            if (PlayerPrefs.GetInt("hdn_touches_version", 1) < 3)
-            {
-                if (Current[(int)GameAction.Lampe] == Key.L) Set(GameAction.Lampe, Key.F);
-                PlayerPrefs.SetInt("hdn_touches_version", 3);
-                PlayerPrefs.Save();
-            }
         }
 
         public static Key Get(GameAction action) => Current[(int)action];
@@ -65,14 +58,31 @@ namespace HotelDeNuit.Player
             return keyboard == null || key == Key.None ? null : keyboard[key];
         }
 
-        /// <summary>La touche est maintenue.</summary>
-        public static bool Held(GameAction action) => Control(action)?.isPressed ?? false;
+        /// <summary>La touche (ou le bouton de la manette) est maintenue.</summary>
+        public static bool Held(GameAction action) => (Control(action)?.isPressed ?? false) || Pad.Held(action);
 
-        /// <summary>La touche vient d'être enfoncée cette image.</summary>
-        public static bool Pressed(GameAction action) => Control(action)?.wasPressedThisFrame ?? false;
+        /// <summary>La touche (ou le bouton de la manette) vient d'être enfoncée cette image.</summary>
+        public static bool Pressed(GameAction action) => (Control(action)?.wasPressedThisFrame ?? false) || Pad.Pressed(action);
 
-        /// <summary>Nom de la touche selon la disposition du clavier du joueur (ex. « Z » en AZERTY).</summary>
+        // La souris, ou les gâchettes de la manette. Sans souris ni manette : jamais appuyé.
+        public static bool LeftPressed => (Mouse.current?.leftButton.wasPressedThisFrame ?? false) || Pad.FirePressed;
+        public static bool LeftHeld => (Mouse.current?.leftButton.isPressed ?? false) || Pad.FireHeld;
+        public static bool RightPressed => (Mouse.current?.rightButton.wasPressedThisFrame ?? false) || Pad.AimPressed;
+        public static bool RightHeld => (Mouse.current?.rightButton.isPressed ?? false) || Pad.AimHeld;
+
+        /// <summary>Passer un film : Espace maintenu (ou le bouton du bas de la manette).</summary>
+        public static bool SkipHeld => (Keyboard.current?.spaceKey.isPressed ?? false) || Pad.SkipHeld;
+        /// <summary>Fermer un écran : Échap (ou le bouton de droite de la manette).</summary>
+        public static bool BackPressed => (Keyboard.current?.escapeKey.wasPressedThisFrame ?? false) || Pad.Back;
+
+        /// <summary>Nom de la touche selon la disposition du clavier du joueur (ex. « Z » en AZERTY), ou du bouton de la manette.</summary>
         public static string KeyName(GameAction action)
+        {
+            if (Pad.Used && Pad.Get(action) != PadButton.Aucun) return Pad.Name(action);
+            return KeyboardName(action);
+        }
+
+        public static string KeyboardName(GameAction action)
         {
             var control = Control(action);
             return control != null ? control.displayName : Get(action).ToString();
@@ -92,7 +102,7 @@ namespace HotelDeNuit.Player
             GameAction.Lampe => "Lampe torche",
             GameAction.Parler => "Parler (appuyer pour parler)",
             GameAction.ModeMicro => "Changer le mode du micro",
-            GameAction.Talkie => "Talkie-walkie",
+            GameAction.Talkie => "Parler au talkie-walkie (maintenir)",
             GameAction.Lancer => "Lancer l'objet porté (diversion)",
             _ => action.ToString(),
         };

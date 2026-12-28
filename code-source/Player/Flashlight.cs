@@ -39,8 +39,8 @@ namespace HotelDeNuit.Player
         [Tooltip("Plus c'est haut, plus la lampe suit vite la caméra.")]
         public float followSharpness = 14f;
 
-        [Header("Affichage de test")]
-        public bool showDebugHud = true;
+        /// <summary>Atténuation (0 éteinte à 1) : elle baisse quand on se glisse dans une cachette.</summary>
+        [System.NonSerialized] public float dim = 1f;
 
         public float BatteryPercent => maxBattery > 0f ? battery / maxBattery : 0f;
         public bool IsLit => hasFlashlight && isOn;
@@ -48,6 +48,7 @@ namespace HotelDeNuit.Player
         Light _light;
         Transform _followTarget;
         Quaternion _smoothedRotation;
+        float _near = 1f;
 
         void Awake()
         {
@@ -76,8 +77,7 @@ namespace HotelDeNuit.Player
 
             if (isLocalPlayer)
             {
-                var keyboard = Keyboard.current;
-                if (keyboard != null && KeyBindings.Pressed(GameAction.Lampe))
+                if (KeyBindings.Pressed(GameAction.Lampe))
                     isOn = !isOn && battery > 0f;
 
                 if (isOn)
@@ -99,7 +99,13 @@ namespace HotelDeNuit.Player
                 level = Mathf.Lerp(1f, 0.35f, lowness);
                 if (noise < 0.25f * lowness) level *= 0.1f; // coupure brève
             }
-            _light.intensity = intensity * level;
+            // Collée à un mur, elle faisait un disque blanc : elle baisse quand la paroi est tout près.
+            if (isLocalPlayer)
+            {
+                float room = Physics.Raycast(transform.position, transform.forward, out var wall, 1.8f, ~0, QueryTriggerInteraction.Ignore) ? wall.distance / 1.8f : 1f;
+                _near = Mathf.MoveTowards(_near, Mathf.Lerp(0.22f, 1f, room), Time.deltaTime * 4f);
+            }
+            _light.intensity = intensity * level * dim * _near;
         }
 
         [Header("Balancement")]
@@ -134,21 +140,6 @@ namespace HotelDeNuit.Player
         public void Recharge(float seconds)
         {
             battery = Mathf.Min(maxBattery, battery + seconds);
-        }
-
-        void OnGUI()
-        {
-            if (!showDebugHud || !isLocalPlayer || !hasFlashlight) return;
-            var gm = HotelDeNuit.Game.GameManager.Instance;
-            if (gm != null && gm.Phase.Value == HotelDeNuit.Game.GamePhase.Attente) return; // lobby : pas de HUD
-            GUI.matrix = Matrix4x4.identity;
-            const float w = 160f, h = 14f;
-            var back = new Rect(20f, Screen.height - 40f, w, h);
-            GUI.color = new Color(0f, 0f, 0f, 0.6f);
-            GUI.DrawTexture(back, Texture2D.whiteTexture);
-            GUI.color = BatteryPercent < lowBatteryThreshold ? new Color(0.9f, 0.3f, 0.2f) : new Color(0.9f, 0.85f, 0.6f);
-            GUI.DrawTexture(new Rect(back.x + 2f, back.y + 2f, (w - 4f) * BatteryPercent, h - 4f), Texture2D.whiteTexture);
-            GUI.color = Color.white;
         }
     }
 }

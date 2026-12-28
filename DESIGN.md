@@ -102,7 +102,7 @@ Chaque nuit, le client confie **3 missions bonus** tirées au hasard : ramener u
 | T | Talkie-walkie |
 | 1 à 4, molette | Choisir un équipement |
 
-Toutes les touches sont modifiables dans les paramètres.
+Le jeu se joue aussi à la manette. Toutes les touches sont modifiables dans les paramètres.
 
 ## 7. La technique
 

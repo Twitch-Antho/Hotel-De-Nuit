@@ -13,7 +13,9 @@ namespace HotelDeNuit.Player
     {
         const string Key = "hdn_pixelisation";
         public static readonly string[] Names = { "Aucune", "Petite", "Moyenne", "Forte" };
-        static readonly float[] Scales = { 1f, 0.75f, 0.5f, 0.34f };
+        // Des fractions entières : chaque gros pixel couvre exactement 2, 3 ou 4 pixels de l'écran. À 0,75 ou 0,34,
+        // certains étaient plus gros que d'autres et l'image scintillait en mouvement.
+        static readonly float[] Scales = { 1f, 1f / 2f, 1f / 3f, 1f / 4f };
         public const int Default = 1;
 
         static int _level = -1;
@@ -38,6 +40,15 @@ namespace HotelDeNuit.Player
         {
             _level = -1;
             _originalScale = -1f;
+            _share = 1f;
+        }
+
+        static float _share = 1f;
+        /// <summary>Réglage « Qualité » au plus bas : l'image est calculée plus petite encore.</summary>
+        public static float Share
+        {
+            get => _share;
+            set { if (Mathf.Approximately(value, _share)) return; _share = value; Apply(); }
         }
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
@@ -55,8 +66,8 @@ namespace HotelDeNuit.Player
                 _originalScale = urp.renderScale;
                 _originalFilter = urp.upscalingFilter;
             }
-            urp.renderScale = Scales[Level];
-            urp.upscalingFilter = Level == 0 ? _originalFilter : UpscalingFilterSelection.Point;
+            urp.renderScale = Level > 0 ? Scales[Level] : _share; // pixelisée, l'image est déjà légère : on garde la fraction entière
+            urp.upscalingFilter = Level > 0 ? UpscalingFilterSelection.Point : _share < 1f ? UpscalingFilterSelection.FSR : _originalFilter;
         }
 
         /// <summary>Remet le réglage du projet (sinon l'éditeur garderait la pixelisation dans l'asset URP).</summary>

@@ -14,6 +14,9 @@ namespace HotelDeNuit.Player
 
         public string CurrentPrompt { get; private set; }
 
+        /// <summary>Ce que le joueur vise (null : rien).</summary>
+        public IInteractable Target { get; private set; }
+
         PlayerNetwork _player;
 
         void Awake() => _player = GetComponent<PlayerNetwork>();
@@ -21,13 +24,13 @@ namespace HotelDeNuit.Player
         void Update()
         {
             CurrentPrompt = null;
-            if (!_player.IsSpawned || !_player.IsOwner || _player.IsDead || _player.Controller.inputLocked) return;
+            Target = null;
+            if (!_player.IsSpawned || !_player.IsOwner || _player.IsDead || _player.Controller.inputLocked || _player.HideMoving && !_player.IsHidden) return;
 
-            var keyboard = Keyboard.current;
             if (_player.IsHidden)
             {
-                CurrentPrompt = "Sortir de la cachette";
-                if (keyboard != null && KeyBindings.Pressed(GameAction.Utiliser)) _player.ExitHiding();
+                CurrentPrompt = _player.HideMoving ? null : ""; // « E » suffit
+                if (!_player.HideMoving && KeyBindings.Pressed(GameAction.Utiliser)) _player.LeaveHiding();
                 return;
             }
 
@@ -38,11 +41,11 @@ namespace HotelDeNuit.Player
             if (target == null && cart != null && cart.PusherId.Value == _player.OwnerClientId)
                 target = cart;
 
+            Target = target;
             if (target == null) return;
             CurrentPrompt = target.GetPrompt(_player);
             if (CurrentPrompt == null) return;
-
-            if (keyboard != null && KeyBindings.Pressed(GameAction.Utiliser)) target.Interact(_player);
+            if (KeyBindings.Pressed(GameAction.Utiliser)) target.Interact(_player);
         }
 
         readonly RaycastHit[] _hits = new RaycastHit[16];
@@ -53,11 +56,16 @@ namespace HotelDeNuit.Player
         /// </summary>
         IInteractable FindTarget(Transform cam)
         {
+            // Le chariot qu'on pousse ne gêne pas : on vise à travers lui (ouvrir la porte devant soi, sans le lâcher).
+            var cart = Cart.Instance;
+            var pushed = cart != null && cart.PusherId.Value == _player.OwnerClientId ? cart.transform : null;
+            float reach = pushed != null ? this.reach + 0.7f : this.reach;
+
             // 1) Visée exacte d'abord.
-            if (Physics.Raycast(cam.position, cam.forward, out var hit, reach, ~0, QueryTriggerInteraction.Collide))
+            if (Physics.Raycast(cam.position, cam.forward, out var hit, reach, ~0, QueryTriggerInteraction.Collide) && (pushed == null || !hit.collider.transform.IsChildOf(pushed)))
             {
                 var direct = hit.collider.GetComponentInParent<IInteractable>();
-                if (direct != null && direct.GetPrompt(_player) != null) return direct;
+                if (direct != null && !(pushed != null && direct is HotelRoomDoor { IsOpen: true }) && direct.GetPrompt(_player) != null) return direct;
             }
 
             // 2) Sinon, le plus proche du centre de la vue dans un cône étroit.
@@ -67,9 +75,9 @@ namespace HotelDeNuit.Player
             for (int i = 0; i < count; i++)
             {
                 var col = _hits[i].collider;
-                if (col == null || col.transform.IsChildOf(_player.transform)) continue;
+                if (col == null || col.transform.IsChildOf(_player.transform) || pushed != null && col.transform.IsChildOf(pushed)) continue;
                 var candidate = col.GetComponentInParent<IInteractable>();
-                if (candidate == null || candidate.GetPrompt(_player) == null) continue;
+                if (candidate == null || pushed != null && candidate is HotelRoomDoor { IsOpen: true } || candidate.GetPrompt(_player) == null) continue;
 
                 var toTarget = col.bounds.center - cam.position;
                 float angle = Vector3.Angle(cam.forward, toTarget);
@@ -78,7 +86,7 @@ namespace HotelDeNuit.Player
                 // Rien de solide entre nous et l'objet ?
                 if (Physics.Raycast(cam.position, toTarget.normalized, out var block, toTarget.magnitude, ~0, QueryTriggerInteraction.Ignore)
                     && !block.collider.transform.IsChildOf(((Component)candidate).transform) && block.collider != col
-                    && !block.collider.transform.IsChildOf(_player.transform))
+                    && !block.collider.transform.IsChildOf(_player.transform) && !(pushed != null && block.collider.transform.IsChildOf(pushed) && candidate is HotelRoomDoor or ExitDoor))
                     continue;
 
                 if (angle < bestScore)
