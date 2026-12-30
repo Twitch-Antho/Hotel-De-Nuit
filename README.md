@@ -76,15 +76,15 @@ En développement, sortie prévue le 22 octobre 2027 sur Steam.
 
 Création du projet Unity. L'idée de départ : une équipe de récupérateurs, un vieil hôtel abandonné, la nuit... et quelque chose qui n'aime pas qu'on touche à ses affaires.
 
-## Février 2026 : Les Plans
+### Février 2026 : Les Plans
 
 Nous avons commencé à créer nos plans, les bases du jeu sous forme de google doc, pdf, des dessins pour illustrer le jeu
 
-## Avril 2026 : Unity
+### Avril 2026 : Unity
 
 Apprendre, lire des docs, regarder des tutos pour coder sur Unity
 
-## Juillet 2026 : Importation du jeu
+### Juillet 2026 : Importation du jeu
 
 Nous avons crées le projet Unity et nous nous sommes consacré 2 mois entiers à coder dessus, importer nos projets dedans, crée notre REPO Github pour nous transmettre nos code sources de chacun.
 
