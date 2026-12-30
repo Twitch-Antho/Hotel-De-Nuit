@@ -4,7 +4,7 @@
 
 # HÔTEL DE NUIT
 
-**Un jeu d'horreur coopératif, de 1 à 4 joueurs.**<br>
+**Un jeu d'horreur coopératif, de 1 à 4 joueurs. Selon le mod de jeu..**<br>
 Fouillez un vieil hôtel la nuit, remplissez le chariot… et revenez vivants.
 
 [**Voir le site du jeu**](https://twitch-antho.github.io/Hotel-De-Nuit/) · [Le design du jeu](DESIGN.md) · [Le code source partagé](code-source/) · [**Rejoindre le Discord**](https://discord.com/invite/ad7aMevNMx)
@@ -60,7 +60,7 @@ Le jeu complet (niveaux, créatures, histoire) n'est **pas** publié ici, pour g
 
 ## Statut
 
-En développement, sortie prévue en octobre 2027 sur Steam.
+En développement, sortie prévue le 22 octobre 2027 sur Steam.
 
 La [vidéo de lancement](assets/trailer.mp4) (17 s) montre l'équipe qui arrive, les coulisses du développement, et quelques habitants de l'hôtel.<br>
 **Trailer complet (1 min) : bientôt.**
@@ -76,11 +76,21 @@ Nouveautés récentes :
 
 ## Journal de développement
 
-Un résumé par mois, du tout début à aujourd'hui.
-
 ### Décembre 2025 : le début
 
 Création du projet Unity. L'idée de départ : une équipe de récupérateurs, un vieil hôtel abandonné, la nuit... et quelque chose qui n'aime pas qu'on touche à ses affaires.
+
+## Février 2026 : Les Plans
+
+Nous avons commencé à créer nos plans, les bases du jeu sous forme de google doc, pdf, des dessins pour illustrer le jeu
+
+## Avril 2026 : Unity
+
+Apprendre, lire des docs, regarder des tutos pour coder sur Unity
+
+## Juillet 2026 : Importation du jeu
+
+Nous avons crées le projet Unity et nous nous sommes consacré 2 mois entiers à coder dessus, importer nos projets dedans, crée notre REPO Github pour nous transmettre nos code sources de chacun.
 
 ### Octobre 2026 : les fondations
 
