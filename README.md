@@ -62,17 +62,13 @@ Le jeu complet (niveaux, créatures, histoire) n'est **pas** publié ici, pour g
 
 En développement, sortie prévue le 22 octobre 2027 sur Steam.
 
-La [vidéo de lancement](assets/trailer.mp4) (17 s) montre l'équipe qui arrive, les coulisses du développement, et quelques habitants de l'hôtel.<br>
-**Trailer complet (1 min) : bientôt.**
-
-Nouveautés récentes :
-- un **nouveau menu principal**, sous la pluie, devant l'enseigne au néon ;
-- une courte cinématique à l'arrivée du camion devant l'hôtel ;
-- le jeu **en français et en anglais** ;
-- le jeu **à la manette** ;
-- un ami peut **rejoindre une partie déjà commencée** ;
-- des **personnages remodelés**, et le jeu qui s'affiche sur votre **profil Discord** ;
-- un jeu plus fluide, et une option **Pixelisation** (style rétro) dans les réglages Image.
+## Planning de 2027: (en cours de préparation)
+- 2 Janvier 2027: La [vidéo de lancement](assets/trailer.mp4) (17 s) montre l'équipe qui arrive.
+- Trailer & Steam Next (Demo)
+- Juillet Demo
+- Août Trailer
+- Septembre Trailer
+- Octobre Trailer officiel
 
 ## Journal de développement
 
@@ -117,4 +113,4 @@ Le reste, on vous laisse le découvrir en jeu.
 
 ---
 
-<div align="center"><sub>Hôtel de Nuit © Antho. Le code du dossier <code>code-source/</code> est sous licence MIT ; le reste (jeu, images, vidéo) reste tous droits réservés.</sub></div>
+<div align="center"><sub>Hôtel de Nuit © Antho, Team Royale. Le code du dossier <code>code-source/</code> est sous licence MIT ; le reste (jeu, images, vidéo) reste tous droits réservés.</sub></div>
